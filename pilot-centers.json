@@ -1,0 +1,2370 @@
+{
+  "dataset": "OpenSlotKids Tyler-Longview pilot - licensed child care centers",
+  "source": "Texas HHSC Child Care Regulation public records (data.texas.gov dataset bc5r-88dy, CC0)",
+  "count": 142,
+  "centers": [
+    {
+      "operation_id": "805488",
+      "osk_id": "osk000001",
+      "slug": "bullard-early-education",
+      "name": "Bullard Early Education",
+      "city": "Bullard",
+      "county": "Smith",
+      "zip": "75757",
+      "capacity": 150,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2011-08-23"
+    },
+    {
+      "operation_id": "1519863",
+      "osk_id": "osk000002",
+      "slug": "krhs-little-eagles",
+      "name": "KRH's Little Eagles",
+      "city": "Diana",
+      "county": "Upshur",
+      "zip": "75640",
+      "capacity": 119,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2025-11-17"
+    },
+    {
+      "operation_id": "1368161",
+      "osk_id": "osk000003",
+      "slug": "bright-beginnings-early-education-and-childcare-center",
+      "name": "Bright Beginnings Early Education and Childcare Center",
+      "city": "Flint",
+      "county": "Smith",
+      "zip": "75762",
+      "capacity": 52,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2021-08-11"
+    },
+    {
+      "operation_id": "1194296",
+      "osk_id": "osk000004",
+      "slug": "st-marys-early-childhood-learning-center",
+      "name": "St. Mary's Early Childhood Learning Center",
+      "city": "Flint",
+      "county": "Smith",
+      "zip": "75762",
+      "capacity": 72,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2016-02-08"
+    },
+    {
+      "operation_id": "1468013",
+      "osk_id": "osk000005",
+      "slug": "bright-beginnings-lighthouse-christian-academy",
+      "name": "Bright Beginnings Lighthouse Christian Academy",
+      "city": "Gilmer",
+      "county": "Upshur",
+      "zip": "75644",
+      "capacity": 51,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-09-04"
+    },
+    {
+      "operation_id": "157009",
+      "osk_id": "osk000006",
+      "slug": "first-baptist-church-cdc",
+      "name": "First Baptist Church CDC",
+      "city": "Gilmer",
+      "county": "Upshur",
+      "zip": "75644",
+      "capacity": 227,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1999-02-04"
+    },
+    {
+      "operation_id": "1475368",
+      "osk_id": "osk000007",
+      "slug": "gilmer-kindercare",
+      "name": "Gilmer KinderCare",
+      "city": "Gilmer",
+      "county": "Upshur",
+      "zip": "75644",
+      "capacity": 159,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-05-31"
+    },
+    {
+      "operation_id": "748968",
+      "osk_id": "osk000008",
+      "slug": "just-kids",
+      "name": "Just Kids",
+      "city": "Gilmer",
+      "county": "Upshur",
+      "zip": "75645",
+      "capacity": 51,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2011-11-18"
+    },
+    {
+      "operation_id": "1337614",
+      "osk_id": "osk000009",
+      "slug": "little-house-pre-k",
+      "name": "Little House Pre-K",
+      "city": "Gilmer",
+      "county": "Upshur",
+      "zip": "75644",
+      "capacity": 17,
+      "ages_served": [
+        "Pre-K (3-5 years)"
+      ],
+      "license_issuance_date": "2020-01-09"
+    },
+    {
+      "operation_id": "1513997",
+      "osk_id": "osk000010",
+      "slug": "awesome-youth-sports-of-gladewater",
+      "name": "Awesome Youth Sports of Gladewater",
+      "city": "Gladewater",
+      "county": "Gregg",
+      "zip": "75647",
+      "capacity": 100,
+      "ages_served": [
+        "School-age"
+      ],
+      "license_issuance_date": "2026-11-09"
+    },
+    {
+      "operation_id": "295187",
+      "osk_id": "osk000011",
+      "slug": "blocks-in-your-socks-ccc",
+      "name": "Blocks In Your Socks CCC",
+      "city": "Gladewater",
+      "county": "Gregg",
+      "zip": "75647",
+      "capacity": 85,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2006-11-30"
+    },
+    {
+      "operation_id": "1505694",
+      "osk_id": "osk000012",
+      "slug": "kids-r-here-learning-academy",
+      "name": "Kids R Here Learning Academy",
+      "city": "Gladewater",
+      "county": "Gregg",
+      "zip": "75647",
+      "capacity": 85,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2025-07-15"
+    },
+    {
+      "operation_id": "839588",
+      "osk_id": "osk000013",
+      "slug": "kids-world-childcare",
+      "name": "Kids World Childcare",
+      "city": "Gladewater",
+      "county": "Upshur",
+      "zip": "75647",
+      "capacity": 42,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2011-08-30"
+    },
+    {
+      "operation_id": "1360493",
+      "osk_id": "osk000014",
+      "slug": "little-llamas-lc",
+      "name": "Little Llamas LC",
+      "city": "Gladewater",
+      "county": "Gregg",
+      "zip": "75647",
+      "capacity": 121,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2021-01-25"
+    },
+    {
+      "operation_id": "1230438",
+      "osk_id": "osk000015",
+      "slug": "extended-family-preschool",
+      "name": "Extended Family Preschool",
+      "city": "Hallsville",
+      "county": "Harrison",
+      "zip": "75650",
+      "capacity": 129,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2016-06-27"
+    },
+    {
+      "operation_id": "155630",
+      "osk_id": "osk000016",
+      "slug": "first-friends",
+      "name": "First Friends",
+      "city": "Hallsville",
+      "county": "Harrison",
+      "zip": "75650",
+      "capacity": 40,
+      "ages_served": [
+        "Pre-K (3-5 years)"
+      ],
+      "license_issuance_date": "2000-03-09"
+    },
+    {
+      "operation_id": "1395453",
+      "osk_id": "osk000017",
+      "slug": "hallsville-child-development-center",
+      "name": "Hallsville Child Development Center",
+      "city": "Hallsville",
+      "county": "Harrison",
+      "zip": "75650",
+      "capacity": 140,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2022-06-02"
+    },
+    {
+      "operation_id": "1500670",
+      "osk_id": "osk000018",
+      "slug": "lil-cats-child-development-center",
+      "name": "Lil' Cats Child Development Center",
+      "city": "Harleton",
+      "county": "Harrison",
+      "zip": "75651",
+      "capacity": 52,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-03-31"
+    },
+    {
+      "operation_id": "1239091",
+      "osk_id": "osk000019",
+      "slug": "bricks-learning-center",
+      "name": "Bricks Learning Center",
+      "city": "Kilgore",
+      "county": "Gregg",
+      "zip": "75662",
+      "capacity": 81,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2016-09-29"
+    },
+    {
+      "operation_id": "1538796",
+      "osk_id": "osk000020",
+      "slug": "childrens-amazing-palace-la",
+      "name": "Children's Amazing Palace LA",
+      "city": "Kilgore",
+      "county": "Gregg",
+      "zip": "75662",
+      "capacity": 44,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-12-04"
+    },
+    {
+      "operation_id": "1456634",
+      "osk_id": "osk000021",
+      "slug": "childrens-amazing-palace-learning-academy",
+      "name": "Children's Amazing Palace Learning Academy",
+      "city": "Kilgore",
+      "county": "Gregg",
+      "zip": "75662",
+      "capacity": 44,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-01-24"
+    },
+    {
+      "operation_id": "147476",
+      "osk_id": "osk000022",
+      "slug": "first-baptist-church-cdc",
+      "name": "First Baptist Church CDC",
+      "city": "Kilgore",
+      "county": "Gregg",
+      "zip": "75662",
+      "capacity": 180,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1997-02-15"
+    },
+    {
+      "operation_id": "287967",
+      "osk_id": "osk000023",
+      "slug": "kids-world-learning-center",
+      "name": "Kids World Learning Center",
+      "city": "Kilgore",
+      "county": "Gregg",
+      "zip": "75662",
+      "capacity": 94,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2006-07-25"
+    },
+    {
+      "operation_id": "309243",
+      "osk_id": "osk000024",
+      "slug": "meadowbrook-preschool-childrens-center",
+      "name": "Meadowbrook Preschool & Childrens Center",
+      "city": "Kilgore",
+      "county": "Gregg",
+      "zip": "75662",
+      "capacity": 125,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2007-07-06"
+    },
+    {
+      "operation_id": "1537344",
+      "osk_id": "osk000025",
+      "slug": "stepping-stone-preschool-llc",
+      "name": "Stepping Stone Preschool LLC",
+      "city": "Kilgore",
+      "county": "Gregg",
+      "zip": "75662",
+      "capacity": 99,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-10-08"
+    },
+    {
+      "operation_id": "1351342",
+      "osk_id": "osk000026",
+      "slug": "big-mamas-love-arc",
+      "name": "Big Mama's Love ARC",
+      "city": "Lindale",
+      "county": "Smith",
+      "zip": "75771",
+      "capacity": 51,
+      "ages_served": [
+        "School-age"
+      ],
+      "license_issuance_date": "2020-10-30"
+    },
+    {
+      "operation_id": "1389977",
+      "osk_id": "osk000027",
+      "slug": "crayon-clubhouse-learning-center",
+      "name": "Crayon Clubhouse Learning Center",
+      "city": "Lindale",
+      "county": "Smith",
+      "zip": "75771",
+      "capacity": 94,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2022-06-01"
+    },
+    {
+      "operation_id": "371304",
+      "osk_id": "osk000028",
+      "slug": "grace-community-of-tyler-early-education-center",
+      "name": "Grace Community of Tyler Early Education Center",
+      "city": "Lindale",
+      "county": "Smith",
+      "zip": "75771",
+      "capacity": 331,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2009-03-06"
+    },
+    {
+      "operation_id": "1494673",
+      "osk_id": "osk000029",
+      "slug": "roaras-backyard-adventures",
+      "name": "Roara's Backyard Adventures",
+      "city": "Lindale",
+      "county": "Smith",
+      "zip": "75771",
+      "capacity": 121,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2025-06-18"
+    },
+    {
+      "operation_id": "168076",
+      "osk_id": "osk000030",
+      "slug": "st-lukes-episcopal-school",
+      "name": "St Lukes Episcopal School",
+      "city": "Lindale",
+      "county": "Smith",
+      "zip": "75771",
+      "capacity": 102,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2001-02-26"
+    },
+    {
+      "operation_id": "343682",
+      "osk_id": "osk000031",
+      "slug": "toy-town-pre-school",
+      "name": "Toy Town Pre-School",
+      "city": "Lindale",
+      "county": "Smith",
+      "zip": "75771",
+      "capacity": 80,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2008-01-02"
+    },
+    {
+      "operation_id": "296107",
+      "osk_id": "osk000032",
+      "slug": "abc-son-shine-school",
+      "name": "ABC Son Shine School",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 43,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2006-12-01"
+    },
+    {
+      "operation_id": "156765",
+      "osk_id": "osk000033",
+      "slug": "alpine-christian-academy",
+      "name": "Alpine Christian Academy",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75605",
+      "capacity": 195,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1999-02-01"
+    },
+    {
+      "operation_id": "1507083",
+      "osk_id": "osk000034",
+      "slug": "alvani-academy",
+      "name": "Alvani Academy",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75605",
+      "capacity": 120,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-01-16"
+    },
+    {
+      "operation_id": "466692",
+      "osk_id": "osk000035",
+      "slug": "applewood-academy-and-day-care-center",
+      "name": "Applewood Academy and Day Care Center",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 118,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2010-04-29"
+    },
+    {
+      "operation_id": "94968",
+      "osk_id": "osk000036",
+      "slug": "asbury-house-child-enrichment-center",
+      "name": "Asbury House Child Enrichment Center",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 58,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1995-07-18"
+    },
+    {
+      "operation_id": "1431218",
+      "osk_id": "osk000037",
+      "slug": "cuddlebugs-learning-center-longview",
+      "name": "Cuddlebugs Learning Center Longview",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 88,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2023-06-14"
+    },
+    {
+      "operation_id": "862969",
+      "osk_id": "osk000038",
+      "slug": "dds-daycamp",
+      "name": "DD'S Daycamp",
+      "city": "Longview",
+      "county": "Harrison",
+      "zip": "75601",
+      "capacity": 87,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2011-09-21"
+    },
+    {
+      "operation_id": "1538527",
+      "osk_id": "osk000039",
+      "slug": "ericas-little-blessing",
+      "name": "Erica's Little Blessing",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 129,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-09-18"
+    },
+    {
+      "operation_id": "1393500",
+      "osk_id": "osk000040",
+      "slug": "explorers-learning-academy",
+      "name": "Explorers Learning Academy",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 98,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2022-06-29"
+    },
+    {
+      "operation_id": "1458886",
+      "osk_id": "osk000041",
+      "slug": "faber-enterprises-dba-jordan-country-day-school",
+      "name": "Faber Enterprises DBA Jordan Country Day School",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 120,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2023-09-28"
+    },
+    {
+      "operation_id": "141436",
+      "osk_id": "osk000042",
+      "slug": "first-step",
+      "name": "First Step",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 96,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2001-01-24"
+    },
+    {
+      "operation_id": "107650",
+      "osk_id": "osk000043",
+      "slug": "garrett-tender-loving-care-learning-center",
+      "name": "Garrett Tender Loving Care Learning Center",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75602",
+      "capacity": 88,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1989-10-13"
+    },
+    {
+      "operation_id": "1242929",
+      "osk_id": "osk000044",
+      "slug": "handprints-child-care-14",
+      "name": "Handprints Child Care 14",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 180,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2016-12-19"
+    },
+    {
+      "operation_id": "558510",
+      "osk_id": "osk000045",
+      "slug": "happy-hippopotamus-daycare-academy",
+      "name": "Happy Hippopotamus Daycare Academy",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 219,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2010-05-03"
+    },
+    {
+      "operation_id": "1112452",
+      "osk_id": "osk000046",
+      "slug": "happy-hippopotamus-daycare-academy-of-spring-hill",
+      "name": "Happy Hippopotamus Daycare Academy of Spring Hill",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 97,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2013-11-06"
+    },
+    {
+      "operation_id": "1345146",
+      "osk_id": "osk000047",
+      "slug": "heero-kids-development-center",
+      "name": "HeeRo Kids Development Center",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 34,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2020-06-30"
+    },
+    {
+      "operation_id": "253366",
+      "osk_id": "osk000048",
+      "slug": "kandyland-kampus-preschool",
+      "name": "Kandyland Kampus Preschool",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 83,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2005-02-11"
+    },
+    {
+      "operation_id": "1212983",
+      "osk_id": "osk000049",
+      "slug": "kid-connection-preschool",
+      "name": "Kid Connection Preschool",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 47,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2016-03-02"
+    },
+    {
+      "operation_id": "169497",
+      "osk_id": "osk000050",
+      "slug": "kid-kountry",
+      "name": "Kid Kountry",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75605",
+      "capacity": 293,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2001-05-17"
+    },
+    {
+      "operation_id": "107998",
+      "osk_id": "osk000051",
+      "slug": "longview-child-development-center",
+      "name": "Longview Child Development Center",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75602",
+      "capacity": 105,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1996-03-13"
+    },
+    {
+      "operation_id": "1534254",
+      "osk_id": "osk000052",
+      "slug": "mentoring-alliance-after-school-bramlette",
+      "name": "Mentoring Alliance After School-Bramlette",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 40,
+      "ages_served": [
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-08-14"
+    },
+    {
+      "operation_id": "1534260",
+      "osk_id": "osk000053",
+      "slug": "mentoring-alliance-after-school-hudson",
+      "name": "Mentoring Alliance After School-Hudson",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75602",
+      "capacity": 50,
+      "ages_served": [
+        "School-age"
+      ],
+      "license_issuance_date": "2026-08-14"
+    },
+    {
+      "operation_id": "1534263",
+      "osk_id": "osk000054",
+      "slug": "mentoring-alliance-after-school-johnston-mcqueen",
+      "name": "Mentoring Alliance After School-Johnston McQueen",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75605",
+      "capacity": 40,
+      "ages_served": [
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-08-13"
+    },
+    {
+      "operation_id": "1534252",
+      "osk_id": "osk000055",
+      "slug": "mentoring-alliance-after-school-ware",
+      "name": "Mentoring Alliance After School-Ware",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75602",
+      "capacity": 40,
+      "ages_served": [
+        "School-age"
+      ],
+      "license_issuance_date": "2026-08-14"
+    },
+    {
+      "operation_id": "97364",
+      "osk_id": "osk000056",
+      "slug": "oak-forest-montessori-school",
+      "name": "Oak Forest Montessori School",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75605",
+      "capacity": 235,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1992-02-18"
+    },
+    {
+      "operation_id": "1078322",
+      "osk_id": "osk000057",
+      "slug": "playing-for-keeps-early-childhood-center",
+      "name": "Playing For Keeps Early Childhood Center",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75602",
+      "capacity": 272,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2013-10-24"
+    },
+    {
+      "operation_id": "100261",
+      "osk_id": "osk000058",
+      "slug": "prep-school",
+      "name": "Prep School",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 85,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1987-02-10"
+    },
+    {
+      "operation_id": "97164",
+      "osk_id": "osk000059",
+      "slug": "presbyterian-childrens-center",
+      "name": "Presbyterian Childrens Center",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 110,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1985-10-08"
+    },
+    {
+      "operation_id": "545788",
+      "osk_id": "osk000060",
+      "slug": "primary-colors-preschool-1",
+      "name": "Primary Colors Preschool 1",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 115,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2010-04-13"
+    },
+    {
+      "operation_id": "545630",
+      "osk_id": "osk000061",
+      "slug": "primary-colors-preschool-2",
+      "name": "Primary Colors Preschool 2",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 128,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2010-03-31"
+    },
+    {
+      "operation_id": "95541",
+      "osk_id": "osk000062",
+      "slug": "school-for-little-children",
+      "name": "School For Little Children",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 175,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1991-03-04"
+    },
+    {
+      "operation_id": "1127967",
+      "osk_id": "osk000063",
+      "slug": "see-saw-childrens-place-afterschool",
+      "name": "See Saw Children's Place - Afterschool",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 60,
+      "ages_served": [
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2013-11-04"
+    },
+    {
+      "operation_id": "963033",
+      "osk_id": "osk000064",
+      "slug": "see-saw-childrens-place-bramlette",
+      "name": "See Saw Children's Place - Bramlette",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 60,
+      "ages_served": [
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2012-01-02"
+    },
+    {
+      "operation_id": "963032",
+      "osk_id": "osk000065",
+      "slug": "see-saw-childrens-place-fairmont",
+      "name": "See Saw Children's Place - Fairmont",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 75,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2012-08-02"
+    },
+    {
+      "operation_id": "1286991",
+      "osk_id": "osk000066",
+      "slug": "see-saw-childrens-place-afterschool-montessori",
+      "name": "See Saw Childrens Place- Afterschool: Montessori",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 70,
+      "ages_served": [
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2018-02-12"
+    },
+    {
+      "operation_id": "1345819",
+      "osk_id": "osk000067",
+      "slug": "small-steps-learning-academy",
+      "name": "Small Steps Learning Academy",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 34,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2020-01-27"
+    },
+    {
+      "operation_id": "1501682",
+      "osk_id": "osk000068",
+      "slug": "small-steps-preparatory-learning-academy",
+      "name": "Small Steps Preparatory Learning Academy",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75604",
+      "capacity": 81,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2025-09-23"
+    },
+    {
+      "operation_id": "1369200",
+      "osk_id": "osk000069",
+      "slug": "the-learning-center",
+      "name": "The Learning Center",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 77,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2021-08-20"
+    },
+    {
+      "operation_id": "1535642",
+      "osk_id": "osk000070",
+      "slug": "the-nest-preschool",
+      "name": "The Nest Preschool",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 50,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-08-26"
+    },
+    {
+      "operation_id": "971574",
+      "osk_id": "osk000071",
+      "slug": "the-son-rise-school",
+      "name": "The Son Rise School",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75603",
+      "capacity": 89,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2012-08-01"
+    },
+    {
+      "operation_id": "225211",
+      "osk_id": "osk000072",
+      "slug": "trinity-extended-day",
+      "name": "Trinity Extended Day",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 132,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2003-10-28"
+    },
+    {
+      "operation_id": "1480474",
+      "osk_id": "osk000073",
+      "slug": "wee-care-learning-academy",
+      "name": "WEE Care Learning Academy",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 31,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2025-01-15"
+    },
+    {
+      "operation_id": "96599",
+      "osk_id": "osk000074",
+      "slug": "wee-learn-center",
+      "name": "Wee Learn Center",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75601",
+      "capacity": 200,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1985-11-22"
+    },
+    {
+      "operation_id": "969148",
+      "osk_id": "osk000075",
+      "slug": "woodland-hills-day-school",
+      "name": "Woodland Hills Day School",
+      "city": "Longview",
+      "county": "Gregg",
+      "zip": "75605",
+      "capacity": 73,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2012-05-29"
+    },
+    {
+      "operation_id": "554309",
+      "osk_id": "osk000076",
+      "slug": "apple-tree-early-childhood-center",
+      "name": "Apple Tree Early Childhood Center",
+      "city": "Marshall",
+      "county": "Harrison",
+      "zip": "75672",
+      "capacity": 75,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2010-10-22"
+    },
+    {
+      "operation_id": "1434556",
+      "osk_id": "osk000077",
+      "slug": "christeys-kids-learning-center",
+      "name": "Christey's Kids Learning Center",
+      "city": "Marshall",
+      "county": "Harrison",
+      "zip": "75670",
+      "capacity": 78,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2023-08-10"
+    },
+    {
+      "operation_id": "1508269",
+      "osk_id": "osk000078",
+      "slug": "creative-care-by-c-s-learning-center",
+      "name": "Creative Care by C & S Learning Center",
+      "city": "Marshall",
+      "county": "Harrison",
+      "zip": "75670",
+      "capacity": 57,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2025-12-17"
+    },
+    {
+      "operation_id": "128059",
+      "osk_id": "osk000079",
+      "slug": "first-united-methodist-day-school",
+      "name": "First United Methodist Day School",
+      "city": "Marshall",
+      "county": "Harrison",
+      "zip": "75670",
+      "capacity": 119,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1993-05-11"
+    },
+    {
+      "operation_id": "1408285",
+      "osk_id": "osk000080",
+      "slug": "gateway-academy",
+      "name": "Gateway Academy",
+      "city": "Marshall",
+      "county": "Harrison",
+      "zip": "75670",
+      "capacity": 51,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2023-01-31"
+    },
+    {
+      "operation_id": "1306251",
+      "osk_id": "osk000081",
+      "slug": "heart-dream-early-childhood-christian-academy",
+      "name": "Heart Dream Early Childhood Christian Academy",
+      "city": "Marshall",
+      "county": "Harrison",
+      "zip": "75670",
+      "capacity": 147,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2018-09-28"
+    },
+    {
+      "operation_id": "974628",
+      "osk_id": "osk000082",
+      "slug": "l-m-christian-daycare-learning-center-ii",
+      "name": "L & M Christian Daycare/Learning Center, II",
+      "city": "Marshall",
+      "county": "Harrison",
+      "zip": "75670",
+      "capacity": 131,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2012-07-31"
+    },
+    {
+      "operation_id": "196608",
+      "osk_id": "osk000083",
+      "slug": "l-and-m-christian-daycare-learning-center",
+      "name": "L and M Christian Daycare/Learning Center",
+      "city": "Marshall",
+      "county": "Harrison",
+      "zip": "75670",
+      "capacity": 127,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2001-11-26"
+    },
+    {
+      "operation_id": "1089365",
+      "osk_id": "osk000084",
+      "slug": "little-angels-learning-center",
+      "name": "Little Angels Learning Center",
+      "city": "Marshall",
+      "county": "Harrison",
+      "zip": "75672",
+      "capacity": 121,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2012-09-05"
+    },
+    {
+      "operation_id": "1310823",
+      "osk_id": "osk000085",
+      "slug": "little-mav-academy",
+      "name": "Little Mav Academy",
+      "city": "Marshall",
+      "county": "Harrison",
+      "zip": "75670",
+      "capacity": 100,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2018-12-18"
+    },
+    {
+      "operation_id": "1407510",
+      "osk_id": "osk000086",
+      "slug": "miles-of-smiles-childcare",
+      "name": "Miles of Smiles Childcare",
+      "city": "Marshall",
+      "county": "Harrison",
+      "zip": "75670",
+      "capacity": 79,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2022-12-01"
+    },
+    {
+      "operation_id": "1360764",
+      "osk_id": "osk000087",
+      "slug": "little-friends-daycare",
+      "name": "Little Friends Daycare",
+      "city": "Ore City",
+      "county": "Upshur",
+      "zip": "75683",
+      "capacity": 93,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2021-03-08"
+    },
+    {
+      "operation_id": "1448995",
+      "osk_id": "osk000088",
+      "slug": "tiger-cubs-learning-academy",
+      "name": "Tiger Cubs Learning Academy",
+      "city": "Troup",
+      "county": "Smith",
+      "zip": "75789",
+      "capacity": 70,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-01-08"
+    },
+    {
+      "operation_id": "197331",
+      "osk_id": "osk000089",
+      "slug": "acute-childrens-montessori-academy",
+      "name": "Acute Childrens Montessori Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 17,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2002-07-05"
+    },
+    {
+      "operation_id": "1474978",
+      "osk_id": "osk000090",
+      "slug": "angelas-little-angels",
+      "name": "Angela's Little Angels",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 50,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-11-20"
+    },
+    {
+      "operation_id": "1461836",
+      "osk_id": "osk000091",
+      "slug": "b-j-h-learning-academy",
+      "name": "B.J.H. Learning Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75709",
+      "capacity": 34,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-03-14"
+    },
+    {
+      "operation_id": "1534674",
+      "osk_id": "osk000092",
+      "slug": "barrel-of-monkeys-christian-academy-tyler",
+      "name": "Barrel of Monkeys Christian Academy-Tyler",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 230,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-07-31"
+    },
+    {
+      "operation_id": "1258796",
+      "osk_id": "osk000093",
+      "slug": "browning-learning-academy",
+      "name": "Browning Learning Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 29,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2016-10-07"
+    },
+    {
+      "operation_id": "1501495",
+      "osk_id": "osk000094",
+      "slug": "busy-bumble-bees-learning-academy-llc",
+      "name": "Busy Bumble Bees Learning Academy LLC",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 30,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-03-19"
+    },
+    {
+      "operation_id": "1337649",
+      "osk_id": "osk000095",
+      "slug": "creative-childrens-academy",
+      "name": "Creative Children's Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 42,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2020-07-16"
+    },
+    {
+      "operation_id": "978468",
+      "osk_id": "osk000096",
+      "slug": "cuddle-bugs-learning-center",
+      "name": "Cuddle Bugs Learning Center",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75707",
+      "capacity": 74,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2013-01-18"
+    },
+    {
+      "operation_id": "1466027",
+      "osk_id": "osk000097",
+      "slug": "dba-lil-people-adventures",
+      "name": "DBA Lil People Adventures",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 48,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-06-03"
+    },
+    {
+      "operation_id": "1323780",
+      "osk_id": "osk000098",
+      "slug": "early-steps-bilingual-academy",
+      "name": "Early Steps Bilingual Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 112,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2019-06-24"
+    },
+    {
+      "operation_id": "1474658",
+      "osk_id": "osk000099",
+      "slug": "early-years-learning-academy",
+      "name": "Early Years Learning Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 35,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-10-23"
+    },
+    {
+      "operation_id": "94336",
+      "osk_id": "osk000100",
+      "slug": "ebenezer-day-care-center",
+      "name": "Ebenezer Day Care Center",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 140,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1986-06-02"
+    },
+    {
+      "operation_id": "299908",
+      "osk_id": "osk000101",
+      "slug": "faith-academy",
+      "name": "Faith Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75707",
+      "capacity": 25,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2006-12-29"
+    },
+    {
+      "operation_id": "189910",
+      "osk_id": "osk000102",
+      "slug": "faithful-care-learning-center",
+      "name": "Faithful Care Learning Center",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 91,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2002-11-05"
+    },
+    {
+      "operation_id": "307860",
+      "osk_id": "osk000103",
+      "slug": "family-learning-center-of-tyler",
+      "name": "Family Learning Center of Tyler",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 66,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)"
+      ],
+      "license_issuance_date": "2007-07-18"
+    },
+    {
+      "operation_id": "1418063",
+      "osk_id": "osk000104",
+      "slug": "first-steps-daycare",
+      "name": "First Steps Daycare",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 34,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2023-03-09"
+    },
+    {
+      "operation_id": "1492613",
+      "osk_id": "osk000105",
+      "slug": "getcap-head-start-and-early-head-start-at-tyler",
+      "name": "GETCAP Head Start and Early Head Start at Tyler",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 82,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)"
+      ],
+      "license_issuance_date": "2025-05-16"
+    },
+    {
+      "operation_id": "938930",
+      "osk_id": "osk000106",
+      "slug": "glenwood-primary-university",
+      "name": "Glenwood Primary University",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 49,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2011-10-04"
+    },
+    {
+      "operation_id": "1438667",
+      "osk_id": "osk000107",
+      "slug": "gods-brand-christian-academy-of-tyler",
+      "name": "God's Brand Christian Academy of Tyler",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 115,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2023-11-03"
+    },
+    {
+      "operation_id": "108275",
+      "osk_id": "osk000108",
+      "slug": "grace-community-of-tyler-early-education-center",
+      "name": "Grace Community of Tyler Early Education Center",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 431,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1992-02-28"
+    },
+    {
+      "operation_id": "94731",
+      "osk_id": "osk000109",
+      "slug": "green-acres-early-education-center",
+      "name": "Green Acres Early Education Center",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 400,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1987-07-28"
+    },
+    {
+      "operation_id": "205486",
+      "osk_id": "osk000110",
+      "slug": "gresham-heights-learning-academy",
+      "name": "Gresham Heights Learning Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 83,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2002-04-29"
+    },
+    {
+      "operation_id": "1303103",
+      "osk_id": "osk000111",
+      "slug": "hand-in-hand-preschool",
+      "name": "Hand in Hand Preschool",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 117,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)"
+      ],
+      "license_issuance_date": "2018-04-17"
+    },
+    {
+      "operation_id": "1367794",
+      "osk_id": "osk000112",
+      "slug": "handprints-academy",
+      "name": "Handprints Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75709",
+      "capacity": 345,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2021-06-17"
+    },
+    {
+      "operation_id": "1488341",
+      "osk_id": "osk000113",
+      "slug": "journeys-of-the-heart-llc",
+      "name": "Journeys of the Heart LLC",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 197,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2025-02-06"
+    },
+    {
+      "operation_id": "104204",
+      "osk_id": "osk000114",
+      "slug": "kids-kaleidoscope",
+      "name": "Kids Kaleidoscope",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 140,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1988-02-18"
+    },
+    {
+      "operation_id": "217596",
+      "osk_id": "osk000115",
+      "slug": "kidz-depot-learning-academy",
+      "name": "Kidz Depot Learning Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 39,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2003-05-30"
+    },
+    {
+      "operation_id": "1473107",
+      "osk_id": "osk000116",
+      "slug": "kidz-depot-learning-academy-llc",
+      "name": "Kidz Depot Learning Academy LLC",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 61,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-09-09"
+    },
+    {
+      "operation_id": "1474377",
+      "osk_id": "osk000117",
+      "slug": "lions-and-lambs-childcare",
+      "name": "Lions and Lambs Childcare",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 43,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-08-20"
+    },
+    {
+      "operation_id": "1484296",
+      "osk_id": "osk000118",
+      "slug": "little-blessings-childcare-preschool-of-tyler",
+      "name": "Little Blessings Childcare & Preschool of Tyler",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 204,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-09-06"
+    },
+    {
+      "operation_id": "100660",
+      "osk_id": "osk000119",
+      "slug": "little-peoples-school",
+      "name": "Little Peoples School",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 130,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)"
+      ],
+      "license_issuance_date": "1997-08-21"
+    },
+    {
+      "operation_id": "1467875",
+      "osk_id": "osk000120",
+      "slug": "live-oaks-childcare",
+      "name": "Live Oaks Childcare",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 48,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)"
+      ],
+      "license_issuance_date": "2024-06-07"
+    },
+    {
+      "operation_id": "322470",
+      "osk_id": "osk000121",
+      "slug": "new-life-early-education",
+      "name": "New Life Early Education",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 350,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2008-02-13"
+    },
+    {
+      "operation_id": "1482566",
+      "osk_id": "osk000122",
+      "slug": "ninos-preschool",
+      "name": "Ninos Preschool",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 43,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2025-01-27"
+    },
+    {
+      "operation_id": "1127577",
+      "osk_id": "osk000123",
+      "slug": "north-tyler-day-nursery",
+      "name": "North Tyler Day Nursery",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 200,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2013-12-04"
+    },
+    {
+      "operation_id": "157565",
+      "osk_id": "osk000124",
+      "slug": "oak-tree-academy",
+      "name": "Oak Tree Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 119,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1998-10-06"
+    },
+    {
+      "operation_id": "1452873",
+      "osk_id": "osk000125",
+      "slug": "profound-pillars",
+      "name": "Profound Pillars",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 34,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2023-12-19"
+    },
+    {
+      "operation_id": "1472207",
+      "osk_id": "osk000126",
+      "slug": "st-gregory-early-learning-center",
+      "name": "St. Gregory Early Learning Center",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 90,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)"
+      ],
+      "license_issuance_date": "2024-08-23"
+    },
+    {
+      "operation_id": "1471412",
+      "osk_id": "osk000127",
+      "slug": "star-christian-academy",
+      "name": "Star Christian Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 49,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-12-30"
+    },
+    {
+      "operation_id": "1287855",
+      "osk_id": "osk000128",
+      "slug": "stepping-stone-school",
+      "name": "Stepping Stone School",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 256,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2017-09-15"
+    },
+    {
+      "operation_id": "1294800",
+      "osk_id": "osk000129",
+      "slug": "the-growing-stick-learning-center-inc",
+      "name": "The Growing Stick Learning Center, Inc.",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75707",
+      "capacity": 140,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2018-01-19"
+    },
+    {
+      "operation_id": "1445487",
+      "osk_id": "osk000130",
+      "slug": "the-learning-hive",
+      "name": "The Learning Hive",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 183,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2023-11-17"
+    },
+    {
+      "operation_id": "1284216",
+      "osk_id": "osk000131",
+      "slug": "the-primary-leadership-academy",
+      "name": "The Primary Leadership Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75703",
+      "capacity": 152,
+      "ages_served": [
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2018-03-20"
+    },
+    {
+      "operation_id": "1519420",
+      "osk_id": "osk000132",
+      "slug": "tiny-hugs-learning-academy",
+      "name": "Tiny Hugs Learning Academy",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75705",
+      "capacity": 50,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-10-08"
+    },
+    {
+      "operation_id": "1511535",
+      "osk_id": "osk000133",
+      "slug": "tiny-town-learning-center",
+      "name": "Tiny Town Learning Center",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 120,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-01-05"
+    },
+    {
+      "operation_id": "97091",
+      "osk_id": "osk000134",
+      "slug": "trinity-lutheran-child-development-center",
+      "name": "Trinity Lutheran Child Development Center",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 170,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1987-01-12"
+    },
+    {
+      "operation_id": "1272538",
+      "osk_id": "osk000135",
+      "slug": "tyler-christian-preschool",
+      "name": "Tyler Christian Preschool",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 128,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2017-03-14"
+    },
+    {
+      "operation_id": "94116",
+      "osk_id": "osk000136",
+      "slug": "tyler-day-nursery",
+      "name": "Tyler Day Nursery",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75702",
+      "capacity": 150,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1990-01-17"
+    },
+    {
+      "operation_id": "1482324",
+      "osk_id": "osk000137",
+      "slug": "tyler-kindercare",
+      "name": "Tyler KinderCare",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 194,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-08-26"
+    },
+    {
+      "operation_id": "663548",
+      "osk_id": "osk000138",
+      "slug": "visions-of-learning-child-care-center",
+      "name": "Visions of Learning Child Care Center",
+      "city": "Tyler",
+      "county": "Smith",
+      "zip": "75701",
+      "capacity": 78,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2011-06-23"
+    },
+    {
+      "operation_id": "149123",
+      "osk_id": "osk000139",
+      "slug": "mamas-house",
+      "name": "Mamas House",
+      "city": "Whitehouse",
+      "county": "Smith",
+      "zip": "75791",
+      "capacity": 100,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "1997-01-13"
+    },
+    {
+      "operation_id": "1491119",
+      "osk_id": "osk000140",
+      "slug": "new-generation-learning-center",
+      "name": "New Generation Learning Center",
+      "city": "Whitehouse",
+      "county": "Smith",
+      "zip": "75791",
+      "capacity": 195,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2024-12-12"
+    },
+    {
+      "operation_id": "1248790",
+      "osk_id": "osk000141",
+      "slug": "reach-high-early-learning-center",
+      "name": "Reach High Early Learning Center",
+      "city": "Whitehouse",
+      "county": "Smith",
+      "zip": "75791",
+      "capacity": 53,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2017-01-12"
+    },
+    {
+      "operation_id": "1288263",
+      "osk_id": "osk000142",
+      "slug": "the-rec",
+      "name": "The REC",
+      "city": "Whitehouse",
+      "county": "Smith",
+      "zip": "75791",
+      "capacity": 121,
+      "ages_served": [
+        "School-age"
+      ],
+      "license_issuance_date": "2018-03-08"
+    }
+  ]
+}

@@ -1,0 +1,4130 @@
+{
+  "dataset": "OpenSlotKids Texas - licensed child care facilities by city",
+  "source": "Texas HHSC Child Care Regulation public records (data.texas.gov dataset bc5r-88dy, CC0)",
+  "dataset_date": "2026-12-06",
+  "license": "CC0 - public records",
+  "notes": "Counts are licensed operations from the December 6, 2026 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included - confirmed openings are live only in the Tyler-Longview pilot area.",
+  "count": 824,
+  "cities": [
+    {
+      "name": "Abbott",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Abernathy",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Abilene",
+      "facilities": 80,
+      "centers": 42
+    },
+    {
+      "name": "Addison",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Adkins",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Agua Dulce",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Alamo",
+      "facilities": 18,
+      "centers": 17
+    },
+    {
+      "name": "Alba",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Albany",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Aledo",
+      "facilities": 16,
+      "centers": 15
+    },
+    {
+      "name": "Alice",
+      "facilities": 15,
+      "centers": 14
+    },
+    {
+      "name": "Allen",
+      "facilities": 53,
+      "centers": 35
+    },
+    {
+      "name": "Alpine",
+      "facilities": 5,
+      "centers": 2
+    },
+    {
+      "name": "Alto",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Alton",
+      "facilities": 11,
+      "centers": 11
+    },
+    {
+      "name": "Alvarado",
+      "facilities": 7,
+      "centers": 6
+    },
+    {
+      "name": "Alvin",
+      "facilities": 15,
+      "centers": 14
+    },
+    {
+      "name": "Alvord",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Amarillo",
+      "facilities": 119,
+      "centers": 61
+    },
+    {
+      "name": "Anahuac",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Anderson",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Andrews",
+      "facilities": 6,
+      "centers": 5
+    },
+    {
+      "name": "Angleton",
+      "facilities": 17,
+      "centers": 15
+    },
+    {
+      "name": "Anna",
+      "facilities": 19,
+      "centers": 13
+    },
+    {
+      "name": "Anson",
+      "facilities": 3,
+      "centers": 0
+    },
+    {
+      "name": "Anthony",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Aransas Pass",
+      "facilities": 6,
+      "centers": 3
+    },
+    {
+      "name": "Archer City",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Arcola",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Argyle",
+      "facilities": 13,
+      "centers": 12
+    },
+    {
+      "name": "Arlington",
+      "facilities": 204,
+      "centers": 110
+    },
+    {
+      "name": "Arp",
+      "facilities": 2,
+      "centers": 0
+    },
+    {
+      "name": "Aspermont",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Atascocita",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Atascosa",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Athens",
+      "facilities": 7,
+      "centers": 7
+    },
+    {
+      "name": "Atlanta",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Aubrey",
+      "facilities": 53,
+      "centers": 16
+    },
+    {
+      "name": "Aurora",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Austin",
+      "facilities": 567,
+      "centers": 458
+    },
+    {
+      "name": "Axtell",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Azle",
+      "facilities": 17,
+      "centers": 14
+    },
+    {
+      "name": "Bacliff",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Baird",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Balch Springs",
+      "facilities": 7,
+      "centers": 3
+    },
+    {
+      "name": "Balcones Heights",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Ballinger",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Bandera",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Bangs",
+      "facilities": 2,
+      "centers": 0
+    },
+    {
+      "name": "Banquete",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Bartlett",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Bartonville",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Bastrop",
+      "facilities": 27,
+      "centers": 18
+    },
+    {
+      "name": "Batesville",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Bay City",
+      "facilities": 13,
+      "centers": 10
+    },
+    {
+      "name": "Baytown",
+      "facilities": 48,
+      "centers": 31
+    },
+    {
+      "name": "Beasley",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Beaumont",
+      "facilities": 57,
+      "centers": 39
+    },
+    {
+      "name": "Beckville",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Bedford",
+      "facilities": 27,
+      "centers": 14
+    },
+    {
+      "name": "Bee Cave",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Beeville",
+      "facilities": 7,
+      "centers": 6
+    },
+    {
+      "name": "Bellaire",
+      "facilities": 10,
+      "centers": 10
+    },
+    {
+      "name": "Bellmead",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Bellville",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Belton",
+      "facilities": 14,
+      "centers": 10
+    },
+    {
+      "name": "Ben Wheeler",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Benbrook",
+      "facilities": 11,
+      "centers": 7
+    },
+    {
+      "name": "Bertram",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Big Bend National Pa",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Big Lake",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Big Sandy",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Big Spring",
+      "facilities": 9,
+      "centers": 8
+    },
+    {
+      "name": "Blanco",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Blessing",
+      "facilities": 2,
+      "centers": 0
+    },
+    {
+      "name": "Blossom",
+      "facilities": 2,
+      "centers": 0
+    },
+    {
+      "name": "Blue Mound",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Blue Ridge",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Boerne",
+      "facilities": 27,
+      "centers": 22
+    },
+    {
+      "name": "Bonham",
+      "facilities": 8,
+      "centers": 4
+    },
+    {
+      "name": "Borger",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Bowie",
+      "facilities": 5,
+      "centers": 3
+    },
+    {
+      "name": "Boyd",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Boys Ranch",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Brackettville",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Brady",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Brazoria",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Breckenridge",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Brenham",
+      "facilities": 15,
+      "centers": 10
+    },
+    {
+      "name": "Bridge City",
+      "facilities": 9,
+      "centers": 6
+    },
+    {
+      "name": "Bridgeport",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Broaddus",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Brookshire",
+      "facilities": 11,
+      "centers": 7
+    },
+    {
+      "name": "Brownfield",
+      "facilities": 6,
+      "centers": 3
+    },
+    {
+      "name": "Brownsboro",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Brownsville",
+      "facilities": 109,
+      "centers": 108
+    },
+    {
+      "name": "Brownwood",
+      "facilities": 11,
+      "centers": 8
+    },
+    {
+      "name": "Bryan",
+      "facilities": 67,
+      "centers": 41
+    },
+    {
+      "name": "Bryson",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Buda",
+      "facilities": 24,
+      "centers": 18
+    },
+    {
+      "name": "Buffalo",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Buffalo Gap",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Bullard",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Bulverde",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Buna",
+      "facilities": 5,
+      "centers": 2
+    },
+    {
+      "name": "Burkburnett",
+      "facilities": 7,
+      "centers": 4
+    },
+    {
+      "name": "Burleson",
+      "facilities": 29,
+      "centers": 17
+    },
+    {
+      "name": "Burnet",
+      "facilities": 9,
+      "centers": 8
+    },
+    {
+      "name": "Burton",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Byers",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Cactus",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Caddo Mills",
+      "facilities": 9,
+      "centers": 7
+    },
+    {
+      "name": "Caldwell",
+      "facilities": 7,
+      "centers": 5
+    },
+    {
+      "name": "Cameron",
+      "facilities": 7,
+      "centers": 4
+    },
+    {
+      "name": "Camp Wood",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Canadian",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Canton",
+      "facilities": 6,
+      "centers": 3
+    },
+    {
+      "name": "Canutillo",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Canyon",
+      "facilities": 10,
+      "centers": 5
+    },
+    {
+      "name": "Canyon Lake",
+      "facilities": 6,
+      "centers": 5
+    },
+    {
+      "name": "Carrizo Springs",
+      "facilities": 6,
+      "centers": 5
+    },
+    {
+      "name": "Carrollton",
+      "facilities": 89,
+      "centers": 53
+    },
+    {
+      "name": "Carthage",
+      "facilities": 5,
+      "centers": 4
+    },
+    {
+      "name": "Castroville",
+      "facilities": 5,
+      "centers": 4
+    },
+    {
+      "name": "Cedar Creek",
+      "facilities": 6,
+      "centers": 4
+    },
+    {
+      "name": "Cedar Hill",
+      "facilities": 40,
+      "centers": 23
+    },
+    {
+      "name": "Cedar Park",
+      "facilities": 73,
+      "centers": 50
+    },
+    {
+      "name": "Celina",
+      "facilities": 37,
+      "centers": 16
+    },
+    {
+      "name": "Center",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Centerville",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Chandler",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Channelview",
+      "facilities": 6,
+      "centers": 3
+    },
+    {
+      "name": "Charlotte",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Childress",
+      "facilities": 6,
+      "centers": 3
+    },
+    {
+      "name": "Chillicothe",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "China",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "China Spring",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Christoval",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Cibolo",
+      "facilities": 21,
+      "centers": 11
+    },
+    {
+      "name": "Cisco",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Clarendon",
+      "facilities": 2,
+      "centers": 0
+    },
+    {
+      "name": "Clarksville",
+      "facilities": 2,
+      "centers": 0
+    },
+    {
+      "name": "Claude",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Cleburne",
+      "facilities": 14,
+      "centers": 9
+    },
+    {
+      "name": "Cleveland",
+      "facilities": 12,
+      "centers": 6
+    },
+    {
+      "name": "Clifton",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Clint",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Clute",
+      "facilities": 7,
+      "centers": 6
+    },
+    {
+      "name": "Clyde",
+      "facilities": 6,
+      "centers": 3
+    },
+    {
+      "name": "Coldspring",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Coleman",
+      "facilities": 7,
+      "centers": 2
+    },
+    {
+      "name": "College Station",
+      "facilities": 48,
+      "centers": 35
+    },
+    {
+      "name": "Colleyville",
+      "facilities": 13,
+      "centers": 11
+    },
+    {
+      "name": "Collinsville",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Colmesneil",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Colorado City",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Columbus",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Comanche",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Combes",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Comfort",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Commerce",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Conroe",
+      "facilities": 84,
+      "centers": 53
+    },
+    {
+      "name": "Converse",
+      "facilities": 25,
+      "centers": 12
+    },
+    {
+      "name": "Cooper",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Coppell",
+      "facilities": 29,
+      "centers": 24
+    },
+    {
+      "name": "Copperas Cove",
+      "facilities": 26,
+      "centers": 22
+    },
+    {
+      "name": "Corinth",
+      "facilities": 10,
+      "centers": 6
+    },
+    {
+      "name": "Corpus Christi",
+      "facilities": 158,
+      "centers": 120
+    },
+    {
+      "name": "Corrigan",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Corsicana",
+      "facilities": 23,
+      "centers": 16
+    },
+    {
+      "name": "Cotulla",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Coupland",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Crandall",
+      "facilities": 12,
+      "centers": 6
+    },
+    {
+      "name": "Crane",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Crawford",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Crockett",
+      "facilities": 5,
+      "centers": 3
+    },
+    {
+      "name": "Crosby",
+      "facilities": 16,
+      "centers": 9
+    },
+    {
+      "name": "Crosbyton",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Cross Plains",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Cross Roads",
+      "facilities": 3,
+      "centers": 0
+    },
+    {
+      "name": "Crowell",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Crowley",
+      "facilities": 17,
+      "centers": 7
+    },
+    {
+      "name": "Crystal City",
+      "facilities": 5,
+      "centers": 5
+    },
+    {
+      "name": "Cuero",
+      "facilities": 9,
+      "centers": 5
+    },
+    {
+      "name": "Cypress",
+      "facilities": 115,
+      "centers": 72
+    },
+    {
+      "name": "Daingerfield",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Dale",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Dalhart",
+      "facilities": 8,
+      "centers": 2
+    },
+    {
+      "name": "Dallas",
+      "facilities": 431,
+      "centers": 343
+    },
+    {
+      "name": "Damon",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Danbury",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Dayton",
+      "facilities": 7,
+      "centers": 5
+    },
+    {
+      "name": "De Kalb",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "De Leon",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "DeSoto",
+      "facilities": 43,
+      "centers": 25
+    },
+    {
+      "name": "Decatur",
+      "facilities": 12,
+      "centers": 9
+    },
+    {
+      "name": "Deer Park",
+      "facilities": 15,
+      "centers": 11
+    },
+    {
+      "name": "Del Rio",
+      "facilities": 18,
+      "centers": 12
+    },
+    {
+      "name": "Del Valle",
+      "facilities": 8,
+      "centers": 4
+    },
+    {
+      "name": "Denison",
+      "facilities": 18,
+      "centers": 10
+    },
+    {
+      "name": "Denton",
+      "facilities": 55,
+      "centers": 35
+    },
+    {
+      "name": "Denver City",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Devine",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Diana",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Diboll",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Dickinson",
+      "facilities": 14,
+      "centers": 9
+    },
+    {
+      "name": "Dilley",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Dimmitt",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Donna",
+      "facilities": 23,
+      "centers": 21
+    },
+    {
+      "name": "Driftwood",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Dripping Springs",
+      "facilities": 13,
+      "centers": 12
+    },
+    {
+      "name": "Dublin",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Dumas",
+      "facilities": 8,
+      "centers": 6
+    },
+    {
+      "name": "Duncanville",
+      "facilities": 28,
+      "centers": 16
+    },
+    {
+      "name": "Eagle Lake",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Eagle Pass",
+      "facilities": 25,
+      "centers": 18
+    },
+    {
+      "name": "Early",
+      "facilities": 5,
+      "centers": 2
+    },
+    {
+      "name": "East Bernard",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Eastland",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Ector",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Edcouch",
+      "facilities": 5,
+      "centers": 4
+    },
+    {
+      "name": "Eddy",
+      "facilities": 2,
+      "centers": 0
+    },
+    {
+      "name": "Eden",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Edgecliff Village",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Edgewood",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Edinburg",
+      "facilities": 87,
+      "centers": 75
+    },
+    {
+      "name": "Edna",
+      "facilities": 10,
+      "centers": 4
+    },
+    {
+      "name": "El Campo",
+      "facilities": 11,
+      "centers": 8
+    },
+    {
+      "name": "El Paso",
+      "facilities": 341,
+      "centers": 245
+    },
+    {
+      "name": "Eldorado",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Electra",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Elgin",
+      "facilities": 11,
+      "centers": 6
+    },
+    {
+      "name": "Elkhart",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Elm Mott",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Elmendorf",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Elsa",
+      "facilities": 10,
+      "centers": 9
+    },
+    {
+      "name": "Emory",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Ennis",
+      "facilities": 10,
+      "centers": 4
+    },
+    {
+      "name": "Era",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Escobares",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Euless",
+      "facilities": 17,
+      "centers": 9
+    },
+    {
+      "name": "Eustace",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Evant",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Everman",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Fabens",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Fair Oaks Ranch",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Fairfield",
+      "facilities": 5,
+      "centers": 2
+    },
+    {
+      "name": "Falfurrias",
+      "facilities": 5,
+      "centers": 5
+    },
+    {
+      "name": "Falls City",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Farmers Branch",
+      "facilities": 14,
+      "centers": 12
+    },
+    {
+      "name": "Farmersville",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Farwell",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Fate",
+      "facilities": 14,
+      "centers": 6
+    },
+    {
+      "name": "Fayetteville",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Ferris",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Flatonia",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Flint",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Florence",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Floresville",
+      "facilities": 11,
+      "centers": 6
+    },
+    {
+      "name": "Flower Mound",
+      "facilities": 47,
+      "centers": 31
+    },
+    {
+      "name": "Floydada",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Follett",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Forest Hill",
+      "facilities": 10,
+      "centers": 4
+    },
+    {
+      "name": "Forney",
+      "facilities": 47,
+      "centers": 18
+    },
+    {
+      "name": "Fort Hood",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Fort Stockton",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Fort Worth",
+      "facilities": 413,
+      "centers": 252
+    },
+    {
+      "name": "Franklin",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Frankston",
+      "facilities": 5,
+      "centers": 2
+    },
+    {
+      "name": "Fredericksburg",
+      "facilities": 11,
+      "centers": 6
+    },
+    {
+      "name": "Freeport",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Freer",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Fresno",
+      "facilities": 12,
+      "centers": 5
+    },
+    {
+      "name": "Friendswood",
+      "facilities": 22,
+      "centers": 22
+    },
+    {
+      "name": "Friona",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Frisco",
+      "facilities": 150,
+      "centers": 105
+    },
+    {
+      "name": "Fritch",
+      "facilities": 2,
+      "centers": 0
+    },
+    {
+      "name": "Ft Hancock",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Ft. Worth",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Fulshear",
+      "facilities": 16,
+      "centers": 15
+    },
+    {
+      "name": "Fulton",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Gail",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Gainesville",
+      "facilities": 14,
+      "centers": 7
+    },
+    {
+      "name": "Galena Park",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Galveston",
+      "facilities": 17,
+      "centers": 15
+    },
+    {
+      "name": "Ganado",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Garden City",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Garden Ridge",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Garland",
+      "facilities": 102,
+      "centers": 59
+    },
+    {
+      "name": "Garrison",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Gatesville",
+      "facilities": 8,
+      "centers": 4
+    },
+    {
+      "name": "Gause",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "George West",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Georgetown",
+      "facilities": 81,
+      "centers": 42
+    },
+    {
+      "name": "Giddings",
+      "facilities": 6,
+      "centers": 4
+    },
+    {
+      "name": "Gilmer",
+      "facilities": 5,
+      "centers": 5
+    },
+    {
+      "name": "Gladewater",
+      "facilities": 6,
+      "centers": 5
+    },
+    {
+      "name": "Glen Rose",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Glenn Heights",
+      "facilities": 11,
+      "centers": 5
+    },
+    {
+      "name": "Godley",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Goldthwaite",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Goliad",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Gonzales",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Gorman",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Graham",
+      "facilities": 8,
+      "centers": 7
+    },
+    {
+      "name": "Granbury",
+      "facilities": 23,
+      "centers": 15
+    },
+    {
+      "name": "Grand Prairie",
+      "facilities": 66,
+      "centers": 29
+    },
+    {
+      "name": "Grand Saline",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Grapeland",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Grapevine",
+      "facilities": 16,
+      "centers": 15
+    },
+    {
+      "name": "Greenville",
+      "facilities": 15,
+      "centers": 7
+    },
+    {
+      "name": "Gregory",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Groesbeck",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Groves",
+      "facilities": 8,
+      "centers": 5
+    },
+    {
+      "name": "Groveton",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Gruver",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Gun Barrel City",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Gunter",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Hallettsville",
+      "facilities": 9,
+      "centers": 4
+    },
+    {
+      "name": "Hallsburg",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Hallsville",
+      "facilities": 5,
+      "centers": 3
+    },
+    {
+      "name": "Haltom City",
+      "facilities": 15,
+      "centers": 9
+    },
+    {
+      "name": "Hamilton",
+      "facilities": 5,
+      "centers": 2
+    },
+    {
+      "name": "Hamlin",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Hardin",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Harker Heights",
+      "facilities": 24,
+      "centers": 15
+    },
+    {
+      "name": "Harleton",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Harlingen",
+      "facilities": 48,
+      "centers": 39
+    },
+    {
+      "name": "Harper",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Hart",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Haskell",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Haslet",
+      "facilities": 26,
+      "centers": 15
+    },
+    {
+      "name": "Hawkins",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Hawley",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Hearne",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Heartland",
+      "facilities": 9,
+      "centers": 4
+    },
+    {
+      "name": "Heath",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Hebbronville",
+      "facilities": 6,
+      "centers": 3
+    },
+    {
+      "name": "Helotes",
+      "facilities": 11,
+      "centers": 6
+    },
+    {
+      "name": "Hemphill",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Hempstead",
+      "facilities": 9,
+      "centers": 6
+    },
+    {
+      "name": "Henderson",
+      "facilities": 10,
+      "centers": 9
+    },
+    {
+      "name": "Henrietta",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Hereford",
+      "facilities": 5,
+      "centers": 5
+    },
+    {
+      "name": "Hewitt",
+      "facilities": 5,
+      "centers": 2
+    },
+    {
+      "name": "Hickory Creek",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Hico",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Hidalgo",
+      "facilities": 6,
+      "centers": 4
+    },
+    {
+      "name": "Highland Village",
+      "facilities": 6,
+      "centers": 2
+    },
+    {
+      "name": "Highlands",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Hillsboro",
+      "facilities": 7,
+      "centers": 4
+    },
+    {
+      "name": "Hobson",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Hockley",
+      "facilities": 8,
+      "centers": 5
+    },
+    {
+      "name": "Holland",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Holliday",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Hondo",
+      "facilities": 7,
+      "centers": 4
+    },
+    {
+      "name": "Hooks",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Horizon City",
+      "facilities": 13,
+      "centers": 7
+    },
+    {
+      "name": "Houston",
+      "facilities": 1464,
+      "centers": 930
+    },
+    {
+      "name": "Howe",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Hudson Oaks",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Huffman",
+      "facilities": 5,
+      "centers": 2
+    },
+    {
+      "name": "Hughes Springs",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Humble",
+      "facilities": 108,
+      "centers": 72
+    },
+    {
+      "name": "Huntington",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Huntsville",
+      "facilities": 21,
+      "centers": 16
+    },
+    {
+      "name": "Hurst",
+      "facilities": 15,
+      "centers": 12
+    },
+    {
+      "name": "Hutchins",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Hutto",
+      "facilities": 38,
+      "centers": 22
+    },
+    {
+      "name": "Idalou",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Inez",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Ingleside",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Iola",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Iowa Colony",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Iowa Park",
+      "facilities": 11,
+      "centers": 4
+    },
+    {
+      "name": "Iraan",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Irving",
+      "facilities": 95,
+      "centers": 74
+    },
+    {
+      "name": "Itasca",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Jacksboro",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Jacksonville",
+      "facilities": 7,
+      "centers": 6
+    },
+    {
+      "name": "Jarrell",
+      "facilities": 16,
+      "centers": 10
+    },
+    {
+      "name": "Jasper",
+      "facilities": 9,
+      "centers": 6
+    },
+    {
+      "name": "Jayton",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Jefferson",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Jersey Village",
+      "facilities": 6,
+      "centers": 4
+    },
+    {
+      "name": "Jewett",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Johnson City",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Joshua",
+      "facilities": 7,
+      "centers": 4
+    },
+    {
+      "name": "Jourdanton",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Junction",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Justin",
+      "facilities": 18,
+      "centers": 10
+    },
+    {
+      "name": "Karnes City",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Katy",
+      "facilities": 304,
+      "centers": 171
+    },
+    {
+      "name": "Kaufman",
+      "facilities": 6,
+      "centers": 4
+    },
+    {
+      "name": "Keene",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Keller",
+      "facilities": 20,
+      "centers": 19
+    },
+    {
+      "name": "Kemah",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Kemp",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Kenedy",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Kennedale",
+      "facilities": 7,
+      "centers": 5
+    },
+    {
+      "name": "Kerens",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Kermit",
+      "facilities": 4,
+      "centers": 1
+    },
+    {
+      "name": "Kerrville",
+      "facilities": 15,
+      "centers": 13
+    },
+    {
+      "name": "Kilgore",
+      "facilities": 11,
+      "centers": 7
+    },
+    {
+      "name": "Killeen",
+      "facilities": 157,
+      "centers": 86
+    },
+    {
+      "name": "Kingsland",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Kingsville",
+      "facilities": 19,
+      "centers": 14
+    },
+    {
+      "name": "Kingwood",
+      "facilities": 31,
+      "centers": 27
+    },
+    {
+      "name": "Kirby",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Kirbyville",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Klein",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Knox City",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Kountze",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Krugerville",
+      "facilities": 2,
+      "centers": 0
+    },
+    {
+      "name": "Krum",
+      "facilities": 10,
+      "centers": 5
+    },
+    {
+      "name": "Kyle",
+      "facilities": 49,
+      "centers": 28
+    },
+    {
+      "name": "La Feria",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "La Grange",
+      "facilities": 12,
+      "centers": 6
+    },
+    {
+      "name": "La Joya",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "La Marque",
+      "facilities": 12,
+      "centers": 11
+    },
+    {
+      "name": "La Porte",
+      "facilities": 16,
+      "centers": 13
+    },
+    {
+      "name": "La Pryor",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "La Salle",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "La Vernia",
+      "facilities": 8,
+      "centers": 7
+    },
+    {
+      "name": "Lacoste",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Lago Vista",
+      "facilities": 5,
+      "centers": 4
+    },
+    {
+      "name": "Lake Dallas",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Lake Jackson",
+      "facilities": 27,
+      "centers": 17
+    },
+    {
+      "name": "Lake Worth",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Lakeway",
+      "facilities": 9,
+      "centers": 9
+    },
+    {
+      "name": "Lakewood Village",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Lamesa",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Lampasas",
+      "facilities": 7,
+      "centers": 3
+    },
+    {
+      "name": "Lancaster",
+      "facilities": 28,
+      "centers": 17
+    },
+    {
+      "name": "Lantana",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Laporte",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Laredo",
+      "facilities": 133,
+      "centers": 104
+    },
+    {
+      "name": "Larue",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Lavon",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Lawn",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "League City",
+      "facilities": 33,
+      "centers": 30
+    },
+    {
+      "name": "Leander",
+      "facilities": 105,
+      "centers": 44
+    },
+    {
+      "name": "Leonard",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Levelland",
+      "facilities": 7,
+      "centers": 5
+    },
+    {
+      "name": "Lewisville",
+      "facilities": 42,
+      "centers": 29
+    },
+    {
+      "name": "Lexington",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Liberty",
+      "facilities": 6,
+      "centers": 5
+    },
+    {
+      "name": "Liberty Hill",
+      "facilities": 29,
+      "centers": 13
+    },
+    {
+      "name": "Lindale",
+      "facilities": 10,
+      "centers": 6
+    },
+    {
+      "name": "Linden",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Lindsay",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Lipan",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Little Elm",
+      "facilities": 59,
+      "centers": 19
+    },
+    {
+      "name": "Little River Academy",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Littlefield",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Live Oak",
+      "facilities": 11,
+      "centers": 5
+    },
+    {
+      "name": "Livingston",
+      "facilities": 8,
+      "centers": 7
+    },
+    {
+      "name": "Llano",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Lockhart",
+      "facilities": 11,
+      "centers": 8
+    },
+    {
+      "name": "Lolita",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Lone Oak",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Longview",
+      "facilities": 58,
+      "centers": 44
+    },
+    {
+      "name": "Lorena",
+      "facilities": 5,
+      "centers": 2
+    },
+    {
+      "name": "Los Fresnos",
+      "facilities": 10,
+      "centers": 10
+    },
+    {
+      "name": "Lott",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Louise",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Lubbock",
+      "facilities": 153,
+      "centers": 105
+    },
+    {
+      "name": "Lucas",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Lufkin",
+      "facilities": 34,
+      "centers": 31
+    },
+    {
+      "name": "Luling",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Lumberton",
+      "facilities": 9,
+      "centers": 7
+    },
+    {
+      "name": "Lyford",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Lytle",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Mabank",
+      "facilities": 5,
+      "centers": 4
+    },
+    {
+      "name": "Macdona",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Madisonville",
+      "facilities": 10,
+      "centers": 4
+    },
+    {
+      "name": "Magnolia",
+      "facilities": 26,
+      "centers": 21
+    },
+    {
+      "name": "Malakoff",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Manchaca",
+      "facilities": 8,
+      "centers": 5
+    },
+    {
+      "name": "Manor",
+      "facilities": 26,
+      "centers": 10
+    },
+    {
+      "name": "Mansfield",
+      "facilities": 42,
+      "centers": 25
+    },
+    {
+      "name": "Manvel",
+      "facilities": 16,
+      "centers": 12
+    },
+    {
+      "name": "Marble Falls",
+      "facilities": 7,
+      "centers": 6
+    },
+    {
+      "name": "Marion",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Marlin",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Marshall",
+      "facilities": 15,
+      "centers": 11
+    },
+    {
+      "name": "Mart",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Martindale",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Mason",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Mathis",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Maud",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Maypearl",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "McAllen",
+      "facilities": 73,
+      "centers": 55
+    },
+    {
+      "name": "McCamey",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "McGregor",
+      "facilities": 8,
+      "centers": 5
+    },
+    {
+      "name": "McKinney",
+      "facilities": 137,
+      "centers": 80
+    },
+    {
+      "name": "Meadow",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Meadows Place",
+      "facilities": 5,
+      "centers": 3
+    },
+    {
+      "name": "Medina",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Melissa",
+      "facilities": 21,
+      "centers": 9
+    },
+    {
+      "name": "Memphis",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Menard",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Mercedes",
+      "facilities": 13,
+      "centers": 11
+    },
+    {
+      "name": "Meridian",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Merkel",
+      "facilities": 9,
+      "centers": 1
+    },
+    {
+      "name": "Mesquite",
+      "facilities": 73,
+      "centers": 38
+    },
+    {
+      "name": "Mexia",
+      "facilities": 6,
+      "centers": 5
+    },
+    {
+      "name": "Midland",
+      "facilities": 99,
+      "centers": 81
+    },
+    {
+      "name": "Midlothian",
+      "facilities": 25,
+      "centers": 21
+    },
+    {
+      "name": "Miles",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Mineola",
+      "facilities": 5,
+      "centers": 3
+    },
+    {
+      "name": "Mineral Wells",
+      "facilities": 9,
+      "centers": 4
+    },
+    {
+      "name": "Mission",
+      "facilities": 75,
+      "centers": 68
+    },
+    {
+      "name": "Mission Bend",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Missouri City",
+      "facilities": 67,
+      "centers": 43
+    },
+    {
+      "name": "Monahans",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Mont Belvieu",
+      "facilities": 7,
+      "centers": 7
+    },
+    {
+      "name": "Monte Alto",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Montgomery",
+      "facilities": 15,
+      "centers": 12
+    },
+    {
+      "name": "Moody",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Moulton",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Mount Pleasant",
+      "facilities": 9,
+      "centers": 6
+    },
+    {
+      "name": "Mount Vernon",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Muenster",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Muleshoe",
+      "facilities": 5,
+      "centers": 3
+    },
+    {
+      "name": "Munday",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Murphy",
+      "facilities": 14,
+      "centers": 8
+    },
+    {
+      "name": "Nacogdoches",
+      "facilities": 20,
+      "centers": 14
+    },
+    {
+      "name": "Nash",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Natalia",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Navasota",
+      "facilities": 14,
+      "centers": 10
+    },
+    {
+      "name": "Nederland",
+      "facilities": 16,
+      "centers": 15
+    },
+    {
+      "name": "Needville",
+      "facilities": 7,
+      "centers": 6
+    },
+    {
+      "name": "Nevada",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "New Boston",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "New Braunfels",
+      "facilities": 72,
+      "centers": 38
+    },
+    {
+      "name": "New Caney",
+      "facilities": 9,
+      "centers": 4
+    },
+    {
+      "name": "New Home",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "New Waverly",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Newark",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Newton",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Niederwald",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Nixon",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Nocona",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Nolanville",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Normangee",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "North Richland Hills",
+      "facilities": 30,
+      "centers": 22
+    },
+    {
+      "name": "Northlake",
+      "facilities": 11,
+      "centers": 5
+    },
+    {
+      "name": "Oak Point",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Odem",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Odessa",
+      "facilities": 64,
+      "centers": 49
+    },
+    {
+      "name": "Odonnell",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Olmito",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Olney",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Onalaska",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Orange",
+      "facilities": 17,
+      "centers": 11
+    },
+    {
+      "name": "Orange Grove",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Ore City",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Oyster Creek",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Ozona",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Paducah",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Palacios",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Palestine",
+      "facilities": 10,
+      "centers": 9
+    },
+    {
+      "name": "Palmer",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Palmview",
+      "facilities": 17,
+      "centers": 17
+    },
+    {
+      "name": "Pampa",
+      "facilities": 8,
+      "centers": 8
+    },
+    {
+      "name": "Panhandle",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Pantego",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Paradise",
+      "facilities": 5,
+      "centers": 3
+    },
+    {
+      "name": "Paris",
+      "facilities": 20,
+      "centers": 13
+    },
+    {
+      "name": "Parker",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Pasadena",
+      "facilities": 47,
+      "centers": 37
+    },
+    {
+      "name": "Pearland",
+      "facilities": 91,
+      "centers": 68
+    },
+    {
+      "name": "Pearsall",
+      "facilities": 7,
+      "centers": 5
+    },
+    {
+      "name": "Pecos",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Penitas",
+      "facilities": 5,
+      "centers": 5
+    },
+    {
+      "name": "Perryton",
+      "facilities": 5,
+      "centers": 1
+    },
+    {
+      "name": "Pflugerville",
+      "facilities": 74,
+      "centers": 42
+    },
+    {
+      "name": "Pharr",
+      "facilities": 58,
+      "centers": 50
+    },
+    {
+      "name": "Pilot Point",
+      "facilities": 7,
+      "centers": 4
+    },
+    {
+      "name": "Pinehurst",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Pineland",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Pipe Creek",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Pittsburg",
+      "facilities": 7,
+      "centers": 4
+    },
+    {
+      "name": "Plainview",
+      "facilities": 13,
+      "centers": 6
+    },
+    {
+      "name": "Plano",
+      "facilities": 159,
+      "centers": 105
+    },
+    {
+      "name": "Pleasanton",
+      "facilities": 7,
+      "centers": 6
+    },
+    {
+      "name": "Pointblank",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Pollok",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Ponder",
+      "facilities": 5,
+      "centers": 5
+    },
+    {
+      "name": "Poolville",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Port Aransas",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Port Arthur",
+      "facilities": 18,
+      "centers": 13
+    },
+    {
+      "name": "Port Isabel",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Port Lavaca",
+      "facilities": 12,
+      "centers": 11
+    },
+    {
+      "name": "Port Neches",
+      "facilities": 6,
+      "centers": 4
+    },
+    {
+      "name": "Porter",
+      "facilities": 12,
+      "centers": 4
+    },
+    {
+      "name": "Portland",
+      "facilities": 13,
+      "centers": 9
+    },
+    {
+      "name": "Post",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Poteet",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Poth",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Pottsboro",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Premont",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Presidio",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Princeton",
+      "facilities": 32,
+      "centers": 8
+    },
+    {
+      "name": "Prosper",
+      "facilities": 43,
+      "centers": 30
+    },
+    {
+      "name": "Providence Village",
+      "facilities": 9,
+      "centers": 3
+    },
+    {
+      "name": "Quanah",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Quinlan",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Quitman",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Ralls",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Ranger",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Rankin",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Ravenna",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Raymondville",
+      "facilities": 6,
+      "centers": 6
+    },
+    {
+      "name": "Red Oak",
+      "facilities": 19,
+      "centers": 14
+    },
+    {
+      "name": "Red Rock",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Refugio",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Reno",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Rhome",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Rice",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Richards",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Richardson",
+      "facilities": 59,
+      "centers": 44
+    },
+    {
+      "name": "Richland Hills",
+      "facilities": 5,
+      "centers": 5
+    },
+    {
+      "name": "Richmond",
+      "facilities": 112,
+      "centers": 69
+    },
+    {
+      "name": "Richwood",
+      "facilities": 5,
+      "centers": 3
+    },
+    {
+      "name": "Riesel",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Rio Bravo",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Rio Grande City",
+      "facilities": 21,
+      "centers": 18
+    },
+    {
+      "name": "Rio Hondo",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Rio Vista",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "River Oaks",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Roanoke",
+      "facilities": 9,
+      "centers": 7
+    },
+    {
+      "name": "Robinson",
+      "facilities": 10,
+      "centers": 5
+    },
+    {
+      "name": "Robstown",
+      "facilities": 6,
+      "centers": 3
+    },
+    {
+      "name": "Roby",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Rockdale",
+      "facilities": 6,
+      "centers": 4
+    },
+    {
+      "name": "Rockport",
+      "facilities": 7,
+      "centers": 5
+    },
+    {
+      "name": "Rocksprings",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Rockwall",
+      "facilities": 29,
+      "centers": 22
+    },
+    {
+      "name": "Rogers",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Roma",
+      "facilities": 9,
+      "centers": 8
+    },
+    {
+      "name": "Rosebud",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Rosenberg",
+      "facilities": 34,
+      "centers": 17
+    },
+    {
+      "name": "Rosharn",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Rosharon",
+      "facilities": 20,
+      "centers": 7
+    },
+    {
+      "name": "Round Rock",
+      "facilities": 139,
+      "centers": 78
+    },
+    {
+      "name": "Rowena",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Rowlett",
+      "facilities": 26,
+      "centers": 12
+    },
+    {
+      "name": "Royse  City",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Royse City",
+      "facilities": 22,
+      "centers": 12
+    },
+    {
+      "name": "Rusk",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Sabinal",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Sachse",
+      "facilities": 18,
+      "centers": 9
+    },
+    {
+      "name": "Sadler",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Saginaw",
+      "facilities": 22,
+      "centers": 14
+    },
+    {
+      "name": "Saint Hedwig",
+      "facilities": 3,
+      "centers": 0
+    },
+    {
+      "name": "Salado",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "San Angelo",
+      "facilities": 66,
+      "centers": 42
+    },
+    {
+      "name": "San Antonio",
+      "facilities": 741,
+      "centers": 492
+    },
+    {
+      "name": "San Augustine",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "San Benito",
+      "facilities": 20,
+      "centers": 16
+    },
+    {
+      "name": "San Carlos",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "San Diego",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "San Elizario",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "San Felipe",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "San Juan",
+      "facilities": 31,
+      "centers": 25
+    },
+    {
+      "name": "San Marcos",
+      "facilities": 35,
+      "centers": 25
+    },
+    {
+      "name": "San Saba",
+      "facilities": 8,
+      "centers": 3
+    },
+    {
+      "name": "Sanger",
+      "facilities": 11,
+      "centers": 7
+    },
+    {
+      "name": "Santa Fe",
+      "facilities": 17,
+      "centers": 10
+    },
+    {
+      "name": "Santa Rosa",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Santo",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Savannah",
+      "facilities": 6,
+      "centers": 1
+    },
+    {
+      "name": "Schertz",
+      "facilities": 29,
+      "centers": 17
+    },
+    {
+      "name": "Schulenburg",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Scotland",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Scurry",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Seabrook",
+      "facilities": 5,
+      "centers": 5
+    },
+    {
+      "name": "Seadrift",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Seagoville",
+      "facilities": 7,
+      "centers": 2
+    },
+    {
+      "name": "Seagraves",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Sealy",
+      "facilities": 8,
+      "centers": 7
+    },
+    {
+      "name": "Seguin",
+      "facilities": 24,
+      "centers": 13
+    },
+    {
+      "name": "Selma",
+      "facilities": 6,
+      "centers": 3
+    },
+    {
+      "name": "Seminole",
+      "facilities": 6,
+      "centers": 4
+    },
+    {
+      "name": "Seven Points",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Seymour",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Shady Shores",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Shallowater",
+      "facilities": 4,
+      "centers": 1
+    },
+    {
+      "name": "Shelbyville",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Shenandoah",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Shepherd",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Sherman",
+      "facilities": 28,
+      "centers": 18
+    },
+    {
+      "name": "Shiner",
+      "facilities": 5,
+      "centers": 2
+    },
+    {
+      "name": "Sierra Blanca",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Silsbee",
+      "facilities": 8,
+      "centers": 6
+    },
+    {
+      "name": "Sinton",
+      "facilities": 4,
+      "centers": 1
+    },
+    {
+      "name": "Skellytown",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Skidmore",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Slaton",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Smithville",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Snyder",
+      "facilities": 7,
+      "centers": 4
+    },
+    {
+      "name": "Socorro",
+      "facilities": 11,
+      "centers": 8
+    },
+    {
+      "name": "Somerset",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Somerville",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Sonora",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Sour Lake",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "South Houston",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Southlake",
+      "facilities": 18,
+      "centers": 17
+    },
+    {
+      "name": "Spearman",
+      "facilities": 4,
+      "centers": 1
+    },
+    {
+      "name": "Spicewood",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Splendora",
+      "facilities": 6,
+      "centers": 4
+    },
+    {
+      "name": "Spring",
+      "facilities": 191,
+      "centers": 147
+    },
+    {
+      "name": "Spring Branch",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Springtown",
+      "facilities": 8,
+      "centers": 6
+    },
+    {
+      "name": "St Paul",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Stafford",
+      "facilities": 17,
+      "centers": 15
+    },
+    {
+      "name": "Stamford",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Stanton",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Starbase",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Stephenville",
+      "facilities": 17,
+      "centers": 9
+    },
+    {
+      "name": "Sterling City",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Stinnett",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Stockdale",
+      "facilities": 5,
+      "centers": 2
+    },
+    {
+      "name": "Stratford",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Strawn",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Sugar Land",
+      "facilities": 87,
+      "centers": 63
+    },
+    {
+      "name": "Sugarland",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Sullivan City",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Sulphur Springs",
+      "facilities": 13,
+      "centers": 6
+    },
+    {
+      "name": "Sunnyvale",
+      "facilities": 7,
+      "centers": 5
+    },
+    {
+      "name": "Sunray",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Sweeny",
+      "facilities": 6,
+      "centers": 4
+    },
+    {
+      "name": "Sweetwater",
+      "facilities": 8,
+      "centers": 6
+    },
+    {
+      "name": "Taft",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Tahoka",
+      "facilities": 4,
+      "centers": 2
+    },
+    {
+      "name": "Talco",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Tatum",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Taylor",
+      "facilities": 10,
+      "centers": 7
+    },
+    {
+      "name": "Teague",
+      "facilities": 5,
+      "centers": 3
+    },
+    {
+      "name": "Temple",
+      "facilities": 47,
+      "centers": 32
+    },
+    {
+      "name": "Tenaha",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Terrell",
+      "facilities": 8,
+      "centers": 5
+    },
+    {
+      "name": "Texarkana",
+      "facilities": 28,
+      "centers": 24
+    },
+    {
+      "name": "Texas City",
+      "facilities": 23,
+      "centers": 15
+    },
+    {
+      "name": "The Colony",
+      "facilities": 22,
+      "centers": 11
+    },
+    {
+      "name": "The Woodlands",
+      "facilities": 36,
+      "centers": 33
+    },
+    {
+      "name": "Thorndale",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Thrall",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Three Rivers",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Tilden",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Tioga",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Tolar",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Tomball",
+      "facilities": 54,
+      "centers": 40
+    },
+    {
+      "name": "Tool",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Tornillo",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Trinity",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Trophy Club",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "Troup",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Troy",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Tulia",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Tuscola",
+      "facilities": 3,
+      "centers": 1
+    },
+    {
+      "name": "Tyler",
+      "facilities": 68,
+      "centers": 50
+    },
+    {
+      "name": "Universal City",
+      "facilities": 5,
+      "centers": 4
+    },
+    {
+      "name": "Uvalde",
+      "facilities": 15,
+      "centers": 10
+    },
+    {
+      "name": "Van",
+      "facilities": 3,
+      "centers": 2
+    },
+    {
+      "name": "Van Alstyne",
+      "facilities": 5,
+      "centers": 4
+    },
+    {
+      "name": "Van Horn",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Van Vleck",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Vanderbilt",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Vega",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Venus",
+      "facilities": 7,
+      "centers": 3
+    },
+    {
+      "name": "Vernon",
+      "facilities": 11,
+      "centers": 7
+    },
+    {
+      "name": "Victoria",
+      "facilities": 53,
+      "centers": 34
+    },
+    {
+      "name": "Vidor",
+      "facilities": 16,
+      "centers": 11
+    },
+    {
+      "name": "Vinton",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Von Ormy",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Waco",
+      "facilities": 87,
+      "centers": 65
+    },
+    {
+      "name": "Wake Village",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "Waller",
+      "facilities": 10,
+      "centers": 8
+    },
+    {
+      "name": "Watauga",
+      "facilities": 12,
+      "centers": 7
+    },
+    {
+      "name": "Waxahachie",
+      "facilities": 42,
+      "centers": 29
+    },
+    {
+      "name": "Weatherford",
+      "facilities": 25,
+      "centers": 18
+    },
+    {
+      "name": "Webster",
+      "facilities": 13,
+      "centers": 11
+    },
+    {
+      "name": "Weimar",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Wellington",
+      "facilities": 2,
+      "centers": 1
+    },
+    {
+      "name": "Weslaco",
+      "facilities": 43,
+      "centers": 39
+    },
+    {
+      "name": "West",
+      "facilities": 4,
+      "centers": 3
+    },
+    {
+      "name": "West Columbia",
+      "facilities": 4,
+      "centers": 4
+    },
+    {
+      "name": "West Lake Hills",
+      "facilities": 9,
+      "centers": 9
+    },
+    {
+      "name": "Westlake",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Westminster",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Westworth Village",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Wharton",
+      "facilities": 5,
+      "centers": 5
+    },
+    {
+      "name": "Wheeler",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "White Settlement",
+      "facilities": 6,
+      "centers": 6
+    },
+    {
+      "name": "Whitehouse",
+      "facilities": 5,
+      "centers": 4
+    },
+    {
+      "name": "Whitesboro",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Whitewright",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Whitney",
+      "facilities": 2,
+      "centers": 2
+    },
+    {
+      "name": "Wichita Falls",
+      "facilities": 56,
+      "centers": 32
+    },
+    {
+      "name": "Willis",
+      "facilities": 8,
+      "centers": 3
+    },
+    {
+      "name": "Willow Park",
+      "facilities": 6,
+      "centers": 5
+    },
+    {
+      "name": "Wills Point",
+      "facilities": 7,
+      "centers": 4
+    },
+    {
+      "name": "Wimberley",
+      "facilities": 8,
+      "centers": 5
+    },
+    {
+      "name": "Windcrest",
+      "facilities": 8,
+      "centers": 8
+    },
+    {
+      "name": "Windthorst",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Wink",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Winnie",
+      "facilities": 7,
+      "centers": 7
+    },
+    {
+      "name": "Winnsboro",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Winona",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Winters",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Wolfe City",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Wolfforth",
+      "facilities": 7,
+      "centers": 5
+    },
+    {
+      "name": "Woodsboro",
+      "facilities": 1,
+      "centers": 0
+    },
+    {
+      "name": "Woodson",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Woodville",
+      "facilities": 3,
+      "centers": 3
+    },
+    {
+      "name": "Woodway",
+      "facilities": 6,
+      "centers": 5
+    },
+    {
+      "name": "Wylie",
+      "facilities": 40,
+      "centers": 28
+    },
+    {
+      "name": "Yoakum",
+      "facilities": 6,
+      "centers": 4
+    },
+    {
+      "name": "Yorktown",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Ysleta Del Sur Puebl",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
+      "name": "Zapata",
+      "facilities": 6,
+      "centers": 6
+    }
+  ]
+}

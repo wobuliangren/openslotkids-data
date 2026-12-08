@@ -1,0 +1,22 @@
+{
+  "site": "OpenSlotKids",
+  "pilot_area": "Tyler-Longview, Texas (Smith, Gregg, Harrison, Upshur counties)",
+  "dataset_date": "2026-12-06",
+  "source": "Texas HHSC Child Care Regulation public records, data.texas.gov dataset bc5r-88dy",
+  "license": "CC0 - public records",
+  "counts": {
+    "pilot_licensed_centers": 142,
+    "pilot_all_licensed_operations": 197
+  },
+  "notes": "Opening/vacancy status is not included. A center's openings are shown on OpenSlotKids only after the center confirms them, with the confirmation date.",
+  "api": [
+    {
+      "path": "/api/v1/pilot-centers.json",
+      "description": "Licensed centers in the pilot area: name, city, county, ZIP, licensed capacity, ages served, license issuance date, operation ID. No email addresses are published."
+    },
+    {
+      "path": "/api/v1/meta.json",
+      "description": "Dataset metadata, source and counts."
+    }
+  ]
+}
