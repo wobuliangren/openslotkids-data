@@ -1,10 +1,10 @@
 {
   "dataset": "OpenSlotKids Texas - licensed child care facilities by city",
   "source": "Texas HHSC Child Care Regulation public records (data.texas.gov dataset bc5r-88dy, CC0)",
-  "dataset_date": "2026-12-06",
+  "dataset_date": "2026-12-18",
   "license": "CC0 - public records",
-  "notes": "Counts are licensed operations from the December 6, 2026 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included - confirmed openings are live only in the Tyler-Longview pilot area.",
-  "count": 824,
+  "notes": "Counts are licensed operations from the 2026-12-18 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included.",
+  "count": 821,
   "cities": [
     {
       "name": "Abbott",
@@ -39,7 +39,7 @@
     {
       "name": "Alamo",
       "facilities": 18,
-      "centers": 17
+      "centers": 18
     },
     {
       "name": "Alba",
@@ -63,7 +63,7 @@
     },
     {
       "name": "Allen",
-      "facilities": 53,
+      "facilities": 52,
       "centers": 35
     },
     {
@@ -99,7 +99,7 @@
     {
       "name": "Amarillo",
       "facilities": 119,
-      "centers": 61
+      "centers": 62
     },
     {
       "name": "Anahuac",
@@ -123,7 +123,7 @@
     },
     {
       "name": "Anna",
-      "facilities": 19,
+      "facilities": 18,
       "centers": 13
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Austin",
       "facilities": 567,
-      "centers": 458
+      "centers": 459
     },
     {
       "name": "Axtell",
@@ -277,6 +277,11 @@
       "centers": 1
     },
     {
+      "name": "Batson",
+      "facilities": 1,
+      "centers": 1
+    },
+    {
       "name": "Bay City",
       "facilities": 13,
       "centers": 10
@@ -293,7 +298,7 @@
     },
     {
       "name": "Beaumont",
-      "facilities": 57,
+      "facilities": 58,
       "centers": 39
     },
     {
@@ -483,17 +488,17 @@
     },
     {
       "name": "Brownsville",
-      "facilities": 109,
-      "centers": 108
+      "facilities": 108,
+      "centers": 107
     },
     {
       "name": "Brownwood",
-      "facilities": 11,
+      "facilities": 10,
       "centers": 8
     },
     {
       "name": "Bryan",
-      "facilities": 67,
+      "facilities": 68,
       "centers": 41
     },
     {
@@ -643,7 +648,7 @@
     },
     {
       "name": "Celina",
-      "facilities": 37,
+      "facilities": 38,
       "centers": 16
     },
     {
@@ -703,8 +708,8 @@
     },
     {
       "name": "Cisco",
-      "facilities": 1,
-      "centers": 1
+      "facilities": 2,
+      "centers": 2
     },
     {
       "name": "Clarendon",
@@ -913,7 +918,7 @@
     },
     {
       "name": "Crowley",
-      "facilities": 17,
+      "facilities": 16,
       "centers": 7
     },
     {
@@ -948,8 +953,8 @@
     },
     {
       "name": "Dallas",
-      "facilities": 431,
-      "centers": 343
+      "facilities": 427,
+      "centers": 342
     },
     {
       "name": "Damon",
@@ -978,7 +983,7 @@
     },
     {
       "name": "DeSoto",
-      "facilities": 43,
+      "facilities": 42,
       "centers": 25
     },
     {
@@ -1148,7 +1153,7 @@
     },
     {
       "name": "El Paso",
-      "facilities": 341,
+      "facilities": 342,
       "centers": 245
     },
     {
@@ -1168,8 +1173,8 @@
     },
     {
       "name": "Elkhart",
-      "facilities": 3,
-      "centers": 1
+      "facilities": 2,
+      "centers": 0
     },
     {
       "name": "Elm Mott",
@@ -1303,7 +1308,7 @@
     },
     {
       "name": "Flower Mound",
-      "facilities": 47,
+      "facilities": 46,
       "centers": 31
     },
     {
@@ -1323,7 +1328,7 @@
     },
     {
       "name": "Forney",
-      "facilities": 47,
+      "facilities": 46,
       "centers": 18
     },
     {
@@ -1338,8 +1343,8 @@
     },
     {
       "name": "Fort Worth",
-      "facilities": 413,
-      "centers": 252
+      "facilities": 411,
+      "centers": 250
     },
     {
       "name": "Franklin",
@@ -1428,8 +1433,8 @@
     },
     {
       "name": "Galveston",
-      "facilities": 17,
-      "centers": 15
+      "facilities": 16,
+      "centers": 14
     },
     {
       "name": "Ganado",
@@ -1448,7 +1453,7 @@
     },
     {
       "name": "Garland",
-      "facilities": 102,
+      "facilities": 103,
       "centers": 59
     },
     {
@@ -1498,7 +1503,7 @@
     },
     {
       "name": "Glenn Heights",
-      "facilities": 11,
+      "facilities": 10,
       "centers": 5
     },
     {
@@ -1538,7 +1543,7 @@
     },
     {
       "name": "Grand Prairie",
-      "facilities": 66,
+      "facilities": 65,
       "centers": 29
     },
     {
@@ -1608,8 +1613,8 @@
     },
     {
       "name": "Hallsville",
-      "facilities": 5,
-      "centers": 3
+      "facilities": 6,
+      "centers": 4
     },
     {
       "name": "Haltom City",
@@ -1633,7 +1638,7 @@
     },
     {
       "name": "Harker Heights",
-      "facilities": 24,
+      "facilities": 25,
       "centers": 15
     },
     {
@@ -1798,8 +1803,8 @@
     },
     {
       "name": "Houston",
-      "facilities": 1464,
-      "centers": 930
+      "facilities": 1457,
+      "centers": 929
     },
     {
       "name": "Howe",
@@ -1823,7 +1828,7 @@
     },
     {
       "name": "Humble",
-      "facilities": 108,
+      "facilities": 109,
       "centers": 72
     },
     {
@@ -1848,7 +1853,7 @@
     },
     {
       "name": "Hutto",
-      "facilities": 38,
+      "facilities": 37,
       "centers": 22
     },
     {
@@ -1863,7 +1868,7 @@
     },
     {
       "name": "Ingleside",
-      "facilities": 3,
+      "facilities": 4,
       "centers": 1
     },
     {
@@ -1873,8 +1878,8 @@
     },
     {
       "name": "Iowa Colony",
-      "facilities": 1,
-      "centers": 0
+      "facilities": 2,
+      "centers": 1
     },
     {
       "name": "Iowa Park",
@@ -1913,8 +1918,8 @@
     },
     {
       "name": "Jasper",
-      "facilities": 9,
-      "centers": 6
+      "facilities": 10,
+      "centers": 7
     },
     {
       "name": "Jayton",
@@ -1958,7 +1963,7 @@
     },
     {
       "name": "Justin",
-      "facilities": 18,
+      "facilities": 19,
       "centers": 10
     },
     {
@@ -1969,7 +1974,7 @@
     {
       "name": "Katy",
       "facilities": 304,
-      "centers": 171
+      "centers": 170
     },
     {
       "name": "Kaufman",
@@ -2018,17 +2023,17 @@
     },
     {
       "name": "Kerrville",
-      "facilities": 15,
+      "facilities": 14,
       "centers": 13
     },
     {
       "name": "Kilgore",
-      "facilities": 11,
-      "centers": 7
+      "facilities": 10,
+      "centers": 6
     },
     {
       "name": "Killeen",
-      "facilities": 157,
+      "facilities": 156,
       "centers": 86
     },
     {
@@ -2083,7 +2088,7 @@
     },
     {
       "name": "Kyle",
-      "facilities": 49,
+      "facilities": 48,
       "centers": 28
     },
     {
@@ -2108,8 +2113,8 @@
     },
     {
       "name": "La Porte",
-      "facilities": 16,
-      "centers": 13
+      "facilities": 17,
+      "centers": 14
     },
     {
       "name": "La Pryor",
@@ -2143,8 +2148,8 @@
     },
     {
       "name": "Lake Jackson",
-      "facilities": 27,
-      "centers": 17
+      "facilities": 26,
+      "centers": 16
     },
     {
       "name": "Lake Worth",
@@ -2182,11 +2187,6 @@
       "centers": 2
     },
     {
-      "name": "Laporte",
-      "facilities": 1,
-      "centers": 1
-    },
-    {
       "name": "Laredo",
       "facilities": 133,
       "centers": 104
@@ -2213,7 +2213,7 @@
     },
     {
       "name": "Leander",
-      "facilities": 105,
+      "facilities": 104,
       "centers": 44
     },
     {
@@ -2243,7 +2243,7 @@
     },
     {
       "name": "Liberty Hill",
-      "facilities": 29,
+      "facilities": 30,
       "centers": 13
     },
     {
@@ -2383,7 +2383,7 @@
     },
     {
       "name": "Madisonville",
-      "facilities": 10,
+      "facilities": 11,
       "centers": 4
     },
     {
@@ -2403,13 +2403,13 @@
     },
     {
       "name": "Manor",
-      "facilities": 26,
+      "facilities": 25,
       "centers": 10
     },
     {
       "name": "Mansfield",
-      "facilities": 42,
-      "centers": 25
+      "facilities": 41,
+      "centers": 24
     },
     {
       "name": "Manvel",
@@ -2503,7 +2503,7 @@
     },
     {
       "name": "Melissa",
-      "facilities": 21,
+      "facilities": 22,
       "centers": 9
     },
     {
@@ -2543,7 +2543,7 @@
     },
     {
       "name": "Midland",
-      "facilities": 99,
+      "facilities": 100,
       "centers": 81
     },
     {
@@ -2868,7 +2868,7 @@
     },
     {
       "name": "Pearland",
-      "facilities": 91,
+      "facilities": 90,
       "centers": 68
     },
     {
@@ -2883,8 +2883,8 @@
     },
     {
       "name": "Penitas",
-      "facilities": 5,
-      "centers": 5
+      "facilities": 6,
+      "centers": 6
     },
     {
       "name": "Perryton",
@@ -2933,8 +2933,8 @@
     },
     {
       "name": "Plano",
-      "facilities": 159,
-      "centers": 105
+      "facilities": 158,
+      "centers": 104
     },
     {
       "name": "Pleasanton",
@@ -2993,7 +2993,7 @@
     },
     {
       "name": "Portland",
-      "facilities": 13,
+      "facilities": 12,
       "centers": 9
     },
     {
@@ -3128,13 +3128,13 @@
     },
     {
       "name": "Richmond",
-      "facilities": 112,
-      "centers": 69
+      "facilities": 113,
+      "centers": 70
     },
     {
       "name": "Richwood",
-      "facilities": 5,
-      "centers": 3
+      "facilities": 6,
+      "centers": 4
     },
     {
       "name": "Riesel",
@@ -3227,18 +3227,13 @@
       "centers": 17
     },
     {
-      "name": "Rosharn",
-      "facilities": 2,
-      "centers": 2
-    },
-    {
       "name": "Rosharon",
-      "facilities": 20,
-      "centers": 7
+      "facilities": 22,
+      "centers": 9
     },
     {
       "name": "Round Rock",
-      "facilities": 139,
+      "facilities": 138,
       "centers": 78
     },
     {
@@ -3252,14 +3247,9 @@
       "centers": 12
     },
     {
-      "name": "Royse  City",
-      "facilities": 1,
-      "centers": 1
-    },
-    {
       "name": "Royse City",
-      "facilities": 22,
-      "centers": 12
+      "facilities": 23,
+      "centers": 13
     },
     {
       "name": "Rusk",
@@ -3304,7 +3294,7 @@
     {
       "name": "San Antonio",
       "facilities": 741,
-      "centers": 492
+      "centers": 490
     },
     {
       "name": "San Augustine",
@@ -3378,7 +3368,7 @@
     },
     {
       "name": "Schertz",
-      "facilities": 29,
+      "facilities": 28,
       "centers": 17
     },
     {
@@ -3393,8 +3383,8 @@
     },
     {
       "name": "Scurry",
-      "facilities": 2,
-      "centers": 1
+      "facilities": 1,
+      "centers": 0
     },
     {
       "name": "Seabrook",
@@ -3423,7 +3413,7 @@
     },
     {
       "name": "Seguin",
-      "facilities": 24,
+      "facilities": 23,
       "centers": 13
     },
     {
@@ -3523,7 +3513,7 @@
     },
     {
       "name": "Socorro",
-      "facilities": 11,
+      "facilities": 10,
       "centers": 8
     },
     {
@@ -3573,8 +3563,8 @@
     },
     {
       "name": "Spring",
-      "facilities": 191,
-      "centers": 147
+      "facilities": 187,
+      "centers": 145
     },
     {
       "name": "Spring Branch",
@@ -3643,13 +3633,8 @@
     },
     {
       "name": "Sugar Land",
-      "facilities": 87,
-      "centers": 63
-    },
-    {
-      "name": "Sugarland",
-      "facilities": 2,
-      "centers": 2
+      "facilities": 89,
+      "centers": 65
     },
     {
       "name": "Sullivan City",
@@ -3663,8 +3648,8 @@
     },
     {
       "name": "Sunnyvale",
-      "facilities": 7,
-      "centers": 5
+      "facilities": 8,
+      "centers": 6
     },
     {
       "name": "Sunray",
@@ -3743,8 +3728,8 @@
     },
     {
       "name": "The Woodlands",
-      "facilities": 36,
-      "centers": 33
+      "facilities": 37,
+      "centers": 34
     },
     {
       "name": "Thorndale",
@@ -3883,7 +3868,7 @@
     },
     {
       "name": "Vidor",
-      "facilities": 16,
+      "facilities": 15,
       "centers": 11
     },
     {
@@ -4013,13 +3998,13 @@
     },
     {
       "name": "Wichita Falls",
-      "facilities": 56,
+      "facilities": 54,
       "centers": 32
     },
     {
       "name": "Willis",
-      "facilities": 8,
-      "centers": 3
+      "facilities": 9,
+      "centers": 4
     },
     {
       "name": "Willow Park",
@@ -4108,7 +4093,7 @@
     },
     {
       "name": "Yoakum",
-      "facilities": 6,
+      "facilities": 7,
       "centers": 4
     },
     {
@@ -4117,7 +4102,7 @@
       "centers": 1
     },
     {
-      "name": "Ysleta Del Sur Puebl",
+      "name": "Ysleta del Sur Pueblo",
       "facilities": 1,
       "centers": 1
     },
