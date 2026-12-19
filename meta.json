@@ -1,14 +1,44 @@
 {
   "site": "OpenSlotKids",
+  "state": "Texas",
   "pilot_area": "Tyler-Longview, Texas (Smith, Gregg, Harrison, Upshur counties)",
-  "dataset_date": "2026-12-06",
-  "source": "Texas HHSC Child Care Regulation public records, data.texas.gov dataset bc5r-88dy",
+  "dataset_date": "2026-12-18",
+  "source": "Texas HHSC Child Care Regulation public records (data.texas.gov dataset bc5r-88dy, CC0)",
   "license": "CC0 - public records",
   "counts": {
     "pilot_licensed_centers": 142,
-    "pilot_all_licensed_operations": 197
+    "pilot_all_licensed_operations": 197,
+    "pilot_licensed_seats": 15980,
+    "pilot_center_seats": 15579
   },
-  "notes": "Opening/vacancy status is not included. A center's openings are shown on OpenSlotKids only after the center confirms them, with the confirmation date.",
+  "metros": {
+    "tyler-longview": {
+      "name": "Tyler-Longview",
+      "licensed_centers": 142,
+      "all_licensed_operations": 197,
+      "seats": 15980,
+      "center_seats": 15579,
+      "family_home_seats": 401
+    },
+    "san-antonio": {
+      "name": "San Antonio",
+      "licensed_centers": 699,
+      "all_licensed_operations": 1079,
+      "seats": 85282,
+      "center_seats": 81888,
+      "family_home_seats": 3394
+    },
+    "houston": {
+      "name": "Houston",
+      "licensed_centers": 2315,
+      "all_licensed_operations": 3463,
+      "seats": 324670,
+      "center_seats": 313560,
+      "family_home_seats": 11110
+    }
+  },
+  "unassigned_no_county": 5,
+  "notes": "Opening/vacancy status is not included. A center's openings are shown on OpenSlotKids only after the center confirms them, with the confirmation date. 'seats' is the licensed capacity of ALL institutions in the metro (licensed centers plus family homes); 'center_seats' is centers only. 5 operations in the records have no county listed and are counted in no metro (they are in the statewide totals only).",
   "api": [
     {
       "path": "/api/v1/pilot-centers.json",
