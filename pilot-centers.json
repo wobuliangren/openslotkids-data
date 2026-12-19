@@ -1,6 +1,7 @@
 {
   "dataset": "OpenSlotKids Tyler-Longview pilot - licensed child care centers",
   "source": "Texas HHSC Child Care Regulation public records (data.texas.gov dataset bc5r-88dy, CC0)",
+  "dataset_date": "2026-12-18",
   "count": 142,
   "centers": [
     {
@@ -332,23 +333,6 @@
         "School-age"
       ],
       "license_issuance_date": "2026-12-04"
-    },
-    {
-      "operation_id": "1456634",
-      "osk_id": "osk000021",
-      "slug": "childrens-amazing-palace-learning-academy",
-      "name": "Children's Amazing Palace Learning Academy",
-      "city": "Kilgore",
-      "county": "Gregg",
-      "zip": "75662",
-      "capacity": 44,
-      "ages_served": [
-        "Infant (0-17 months)",
-        "Toddler (18 months-2 years)",
-        "Pre-K (3-5 years)",
-        "School-age"
-      ],
-      "license_issuance_date": "2024-01-24"
     },
     {
       "operation_id": "147476",
@@ -2365,6 +2349,23 @@
         "School-age"
       ],
       "license_issuance_date": "2018-03-08"
+    },
+    {
+      "operation_id": "1542701",
+      "osk_id": "osk001282",
+      "slug": "cool-catz",
+      "name": "Cool Catz",
+      "city": "Hallsville",
+      "county": "Harrison",
+      "zip": "75650",
+      "capacity": 101,
+      "ages_served": [
+        "Infant (0-17 months)",
+        "Toddler (18 months-2 years)",
+        "Pre-K (3-5 years)",
+        "School-age"
+      ],
+      "license_issuance_date": "2026-12-11"
     }
   ]
 }
