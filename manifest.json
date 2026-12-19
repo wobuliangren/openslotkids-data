@@ -1,0 +1,25 @@
+{
+  "files": {
+    "README.md": {
+      "sha256": "ac46df7bbe589ce0b5d7dab3d15d6ce6639c95cf1841d5e64510288528cc3203",
+      "size": 1859
+    },
+    "meta.json": {
+      "sha256": "56bfd718fde6934145491169751b80610a50aa16584e89ccfd131d9315071dbf",
+      "size": 1931
+    },
+    "pilot-centers.json": {
+      "sha256": "d86e2c82fc74287aa30f55ce02c4484315b2a2803e76cdb57c5085f5962be7cd",
+      "size": 63584
+    },
+    "tx-cities.json": {
+      "sha256": "cc7a0a1befacc9ff3bef5706193c719bf80a268ad501e7c5c8c8991ccbb06ddd",
+      "size": 67624
+    },
+    "tyler-longview-licensed-child-care-centers.pdf": {
+      "sha256": "7c455f5738faed43838132129c397f0c1f3c2039683d71d17de7010b37a38a24",
+      "size": 30175
+    }
+  },
+  "snapshot_date": "2026-12-18"
+}
