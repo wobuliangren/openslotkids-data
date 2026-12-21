@@ -11,7 +11,7 @@ child care license dataset (data.texas.gov, CC0 1.0). This repository only
 mirrors data that is already public on openslotkids.com. It contains no
 code, no credentials, no email addresses, and no director names.
 
-- **14,249** licensed Texas providers tracked (snapshot 2026-12-18)
+- **14,254** licensed Texas providers tracked (snapshot 2026-12-20)
 - Pilot area Tyler–Longview: **142** licensed centers
 - License capacity tracked in the pilot: 15,980 slots
 
