@@ -2,7 +2,7 @@
   "site": "OpenSlotKids",
   "state": "Texas",
   "pilot_area": "Tyler-Longview, Texas (Smith, Gregg, Harrison, Upshur counties)",
-  "dataset_date": "2026-12-18",
+  "dataset_date": "2026-12-20",
   "source": "Texas HHSC Child Care Regulation public records (data.texas.gov dataset bc5r-88dy, CC0)",
   "license": "CC0 - public records",
   "counts": {
@@ -22,19 +22,19 @@
     },
     "san-antonio": {
       "name": "San Antonio",
-      "licensed_centers": 699,
-      "all_licensed_operations": 1079,
-      "seats": 85282,
-      "center_seats": 81888,
+      "licensed_centers": 700,
+      "all_licensed_operations": 1080,
+      "seats": 85475,
+      "center_seats": 82081,
       "family_home_seats": 3394
     },
     "houston": {
       "name": "Houston",
-      "licensed_centers": 2315,
-      "all_licensed_operations": 3463,
-      "seats": 324670,
-      "center_seats": 313560,
-      "family_home_seats": 11110
+      "licensed_centers": 2317,
+      "all_licensed_operations": 3464,
+      "seats": 324942,
+      "center_seats": 313844,
+      "family_home_seats": 11098
     }
   },
   "unassigned_no_county": 5,
