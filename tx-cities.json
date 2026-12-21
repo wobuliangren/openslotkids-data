@@ -1,9 +1,9 @@
 {
   "dataset": "OpenSlotKids Texas - licensed child care facilities by city",
   "source": "Texas HHSC Child Care Regulation public records (data.texas.gov dataset bc5r-88dy, CC0)",
-  "dataset_date": "2026-12-18",
+  "dataset_date": "2026-12-20",
   "license": "CC0 - public records",
-  "notes": "Counts are licensed operations from the 2026-12-18 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included.",
+  "notes": "Counts are licensed operations from the 2026-12-20 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included.",
   "count": 821,
   "cities": [
     {
@@ -148,8 +148,8 @@
     },
     {
       "name": "Arcola",
-      "facilities": 2,
-      "centers": 2
+      "facilities": 3,
+      "centers": 3
     },
     {
       "name": "Argyle",
@@ -158,8 +158,8 @@
     },
     {
       "name": "Arlington",
-      "facilities": 204,
-      "centers": 110
+      "facilities": 203,
+      "centers": 109
     },
     {
       "name": "Arp",
@@ -193,7 +193,7 @@
     },
     {
       "name": "Aubrey",
-      "facilities": 53,
+      "facilities": 54,
       "centers": 16
     },
     {
@@ -603,7 +603,7 @@
     },
     {
       "name": "Canyon",
-      "facilities": 10,
+      "facilities": 11,
       "centers": 5
     },
     {
@@ -933,7 +933,7 @@
     },
     {
       "name": "Cypress",
-      "facilities": 115,
+      "facilities": 114,
       "centers": 72
     },
     {
@@ -953,7 +953,7 @@
     },
     {
       "name": "Dallas",
-      "facilities": 427,
+      "facilities": 426,
       "centers": 342
     },
     {
@@ -1328,7 +1328,7 @@
     },
     {
       "name": "Forney",
-      "facilities": 46,
+      "facilities": 47,
       "centers": 18
     },
     {
@@ -1803,7 +1803,7 @@
     },
     {
       "name": "Houston",
-      "facilities": 1457,
+      "facilities": 1456,
       "centers": 929
     },
     {
@@ -2033,8 +2033,8 @@
     },
     {
       "name": "Killeen",
-      "facilities": 156,
-      "centers": 86
+      "facilities": 155,
+      "centers": 85
     },
     {
       "name": "Kingsland",
@@ -2108,8 +2108,8 @@
     },
     {
       "name": "La Marque",
-      "facilities": 12,
-      "centers": 11
+      "facilities": 13,
+      "centers": 12
     },
     {
       "name": "La Porte",
@@ -2483,7 +2483,7 @@
     },
     {
       "name": "McKinney",
-      "facilities": 137,
+      "facilities": 138,
       "centers": 80
     },
     {
@@ -2683,8 +2683,8 @@
     },
     {
       "name": "New Braunfels",
-      "facilities": 72,
-      "centers": 38
+      "facilities": 73,
+      "centers": 39
     },
     {
       "name": "New Caney",
@@ -3128,7 +3128,7 @@
     },
     {
       "name": "Richmond",
-      "facilities": 113,
+      "facilities": 114,
       "centers": 70
     },
     {
@@ -3203,7 +3203,7 @@
     },
     {
       "name": "Rockwall",
-      "facilities": 29,
+      "facilities": 30,
       "centers": 22
     },
     {
@@ -3883,8 +3883,8 @@
     },
     {
       "name": "Waco",
-      "facilities": 87,
-      "centers": 65
+      "facilities": 88,
+      "centers": 66
     },
     {
       "name": "Wake Village",
@@ -3998,7 +3998,7 @@
     },
     {
       "name": "Wichita Falls",
-      "facilities": 54,
+      "facilities": 53,
       "centers": 32
     },
     {
@@ -4008,8 +4008,8 @@
     },
     {
       "name": "Willow Park",
-      "facilities": 6,
-      "centers": 5
+      "facilities": 7,
+      "centers": 6
     },
     {
       "name": "Wills Point",
