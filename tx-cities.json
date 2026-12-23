@@ -1,10 +1,10 @@
 {
   "dataset": "OpenSlotKids Texas - licensed child care facilities by city",
   "source": "Texas HHSC Child Care Regulation public records (data.texas.gov dataset bc5r-88dy, CC0)",
-  "dataset_date": "2026-12-21",
+  "dataset_date": "2026-12-22",
   "license": "CC0 - public records",
-  "notes": "Counts are licensed operations from the 2026-12-21 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included.",
-  "count": 821,
+  "notes": "Counts are licensed operations from the 2026-12-22 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included.",
+  "count": 820,
   "cities": [
     {
       "name": "Abbott",
@@ -158,8 +158,8 @@
     },
     {
       "name": "Arlington",
-      "facilities": 203,
-      "centers": 109
+      "facilities": 204,
+      "centers": 110
     },
     {
       "name": "Arp",
@@ -373,8 +373,8 @@
     },
     {
       "name": "Big Spring",
-      "facilities": 9,
-      "centers": 8
+      "facilities": 8,
+      "centers": 7
     },
     {
       "name": "Blanco",
@@ -603,7 +603,7 @@
     },
     {
       "name": "Canyon",
-      "facilities": 11,
+      "facilities": 10,
       "centers": 5
     },
     {
@@ -643,12 +643,12 @@
     },
     {
       "name": "Cedar Park",
-      "facilities": 73,
-      "centers": 50
+      "facilities": 72,
+      "centers": 49
     },
     {
       "name": "Celina",
-      "facilities": 38,
+      "facilities": 39,
       "centers": 16
     },
     {
@@ -848,7 +848,7 @@
     },
     {
       "name": "Corpus Christi",
-      "facilities": 158,
+      "facilities": 157,
       "centers": 120
     },
     {
@@ -983,8 +983,8 @@
     },
     {
       "name": "DeSoto",
-      "facilities": 42,
-      "centers": 25
+      "facilities": 43,
+      "centers": 26
     },
     {
       "name": "Decatur",
@@ -1120,11 +1120,6 @@
       "name": "Eddy",
       "facilities": 2,
       "centers": 0
-    },
-    {
-      "name": "Eden",
-      "facilities": 1,
-      "centers": 1
     },
     {
       "name": "Edgecliff Village",
@@ -1613,7 +1608,7 @@
     },
     {
       "name": "Hallsville",
-      "facilities": 6,
+      "facilities": 5,
       "centers": 4
     },
     {
@@ -1803,8 +1798,8 @@
     },
     {
       "name": "Houston",
-      "facilities": 1456,
-      "centers": 929
+      "facilities": 1458,
+      "centers": 930
     },
     {
       "name": "Howe",
@@ -2933,8 +2928,8 @@
     },
     {
       "name": "Plano",
-      "facilities": 158,
-      "centers": 104
+      "facilities": 159,
+      "centers": 105
     },
     {
       "name": "Pleasanton",
@@ -3028,7 +3023,7 @@
     },
     {
       "name": "Princeton",
-      "facilities": 32,
+      "facilities": 33,
       "centers": 8
     },
     {
@@ -3293,7 +3288,7 @@
     },
     {
       "name": "San Antonio",
-      "facilities": 741,
+      "facilities": 740,
       "centers": 490
     },
     {
@@ -3563,8 +3558,8 @@
     },
     {
       "name": "Spring",
-      "facilities": 187,
-      "centers": 145
+      "facilities": 186,
+      "centers": 144
     },
     {
       "name": "Spring Branch",
@@ -3883,8 +3878,8 @@
     },
     {
       "name": "Waco",
-      "facilities": 88,
-      "centers": 66
+      "facilities": 89,
+      "centers": 67
     },
     {
       "name": "Wake Village",
