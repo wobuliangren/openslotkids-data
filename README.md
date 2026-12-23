@@ -11,9 +11,9 @@ child care license dataset (data.texas.gov, CC0 1.0). This repository only
 mirrors data that is already public on openslotkids.com. It contains no
 code, no credentials, no email addresses, and no director names.
 
-- **14,253** licensed Texas providers tracked (snapshot 2026-12-21)
+- **14,253** licensed Texas providers tracked (snapshot 2026-12-22)
 - Pilot area Tyler–Longview: **142** licensed centers
-- License capacity tracked in the pilot: 15,980 slots
+- License capacity tracked in the pilot: 15,977 slots
 
 ## Files
 
@@ -21,7 +21,7 @@ code, no credentials, no email addresses, and no director names.
 | --- | --- |
 | `meta.json` | API index: endpoints, counts, license, updated date |
 | `pilot-centers.json` | The 142 Tyler–Longview pilot centers (name, city, county, ZIP, capacity, ages served, license issuance date, operation ID) |
-| `tx-cities.json` | 821 Texas cities with licensed providers |
+| `tx-cities.json` | 820 Texas cities with licensed providers |
 | `manifest.json` | Snapshot date and SHA-256 of every file in this set |
 
 The same files are served live at
