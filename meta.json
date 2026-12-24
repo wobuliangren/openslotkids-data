@@ -2,7 +2,7 @@
   "site": "OpenSlotKids",
   "state": "Texas",
   "pilot_area": "Tyler-Longview, Texas (Smith, Gregg, Harrison, Upshur counties)",
-  "dataset_date": "2026-12-22",
+  "dataset_date": "2026-12-23",
   "source": "Texas HHSC Child Care Regulation public records (data.texas.gov dataset bc5r-88dy, CC0)",
   "license": "CC0 - public records",
   "counts": {
@@ -24,25 +24,25 @@
       "name": "San Antonio",
       "licensed_centers": 700,
       "all_licensed_operations": 1079,
-      "seats": 85463,
-      "center_seats": 82081,
+      "seats": 85417,
+      "center_seats": 82035,
       "family_home_seats": 3382
     },
     "houston": {
       "name": "Houston",
-      "licensed_centers": 2317,
-      "all_licensed_operations": 3465,
-      "seats": 324995,
-      "center_seats": 313885,
-      "family_home_seats": 11110
+      "licensed_centers": 2316,
+      "all_licensed_operations": 3466,
+      "seats": 324656,
+      "center_seats": 313542,
+      "family_home_seats": 11114
     }
   },
   "unassigned_no_county": 5,
-  "notes": "Opening/vacancy status is not included. A center's openings are shown on OpenSlotKids only after the center confirms them, with the confirmation date. 'seats' is the licensed capacity of ALL institutions in the metro (licensed centers plus family homes); 'center_seats' is centers only. 5 operations in the records have no county listed and are counted in no metro (they are in the statewide totals only).",
+  "notes": "Opening/vacancy status is not included. A provider's openings are shown on OpenSlotKids only after the provider confirms them, with the confirmation date; a confirmation counts as current for 30 days. 'seats' is the capacity on the state record of ALL providers in the metro (centers plus family homes, including Listed and Registered homes); 'center_seats' is centers only. Credential types follow the Texas HHSC record: Licensed, Registered, or Listed — Listed and Registered homes are not licensed. Legacy keys named all_licensed_operations / pilot_all_licensed_operations count all credential types. 5 operations in the records have no county listed and are counted in no metro (they are in the statewide totals only).",
   "api": [
     {
       "path": "/api/v1/pilot-centers.json",
-      "description": "Licensed centers in the pilot area: name, city, county, ZIP, licensed capacity, ages served, license issuance date, operation ID. No email addresses are published."
+      "description": "Licensed Centers in the pilot area: name, city, county, ZIP, capacity on the state record, ages served, credential issuance date, operation ID. No email addresses are published."
     },
     {
       "path": "/api/v1/meta.json",
