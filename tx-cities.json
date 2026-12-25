@@ -1,9 +1,9 @@
 {
   "dataset": "OpenSlotKids Texas - licensed child care facilities by city",
   "source": "Texas HHSC Child Care Regulation public records (data.texas.gov dataset bc5r-88dy, CC0)",
-  "dataset_date": "2026-12-23",
+  "dataset_date": "2026-12-24",
   "license": "CC0 - public records",
-  "notes": "Counts are licensed operations from the 2026-12-23 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included.",
+  "notes": "Counts are licensed operations from the 2026-12-24 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included.",
   "count": 820,
   "cities": [
     {
@@ -648,7 +648,7 @@
     },
     {
       "name": "Celina",
-      "facilities": 39,
+      "facilities": 40,
       "centers": 16
     },
     {
@@ -763,7 +763,7 @@
     },
     {
       "name": "Coleman",
-      "facilities": 7,
+      "facilities": 6,
       "centers": 2
     },
     {
@@ -1798,7 +1798,7 @@
     },
     {
       "name": "Houston",
-      "facilities": 1459,
+      "facilities": 1460,
       "centers": 930
     },
     {
@@ -3413,8 +3413,8 @@
     },
     {
       "name": "Selma",
-      "facilities": 6,
-      "centers": 3
+      "facilities": 5,
+      "centers": 2
     },
     {
       "name": "Seminole",
