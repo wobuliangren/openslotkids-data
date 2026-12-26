@@ -13,7 +13,7 @@ mirrors data that is already public on openslotkids.com. It contains no
 code, no credentials, no email addresses, and no director names.
 
 - **14,253** Texas providers on the state record, all credential types
-  (Licensed, Registered and Listed; snapshot 2026-12-24)
+  (Licensed, Registered and Listed; snapshot 2026-12-25)
 - Pilot area Tyler–Longview: **142** licensed centers
 - Capacity on the state record in the pilot area: 15,977 places
 - The live site covers 8,525 providers in Tyler–Longview, San Antonio,
