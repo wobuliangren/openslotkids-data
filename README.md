@@ -1,4 +1,61 @@
-# OpenSlotKids — Public Data
+# OpenSlotKids MCP Server
+
+**OpenSlotKids is a public, read-only Model Context Protocol (MCP) server**
+for finding licensed Texas child care providers and checking openings that
+providers themselves have confirmed, by age group, with the confirmation
+date beside each opening. It is listed in the official MCP Registry as
+`io.github.wobuliangren/openslotkids`.
+
+- **MCP endpoint (Streamable HTTP):** `https://openslotkids-mcp.pages.dev/mcp`
+- **Authentication:** none — no login, no API key
+- **Website:** [OpenSlotKids](https://openslotkids.com)
+- This repository is the public data mirror behind the server; the MCP
+  server itself is hosted remotely at the endpoint above, so there is
+  nothing to install or run locally.
+
+## Set up the MCP server
+
+Claude Code:
+
+```bash
+claude mcp add --transport http openslotkids https://openslotkids-mcp.pages.dev/mcp
+```
+
+Cursor, Claude Desktop, or any MCP client that reads an `mcpServers` JSON
+config:
+
+```json
+{
+  "mcpServers": {
+    "openslotkids": {
+      "url": "https://openslotkids-mcp.pages.dev/mcp"
+    }
+  }
+}
+```
+
+VS Code:
+
+```bash
+code --add-mcp '{"name":"openslotkids","type":"http","url":"https://openslotkids-mcp.pages.dev/mcp"}'
+```
+
+Then ask your assistant, for example: “Find licensed child care centers in
+Tyler, Texas that take infants” or “Does this provider have confirmed
+openings for toddlers?”
+
+## MCP tools
+
+| Tool | What it does |
+| --- | --- |
+| `search_childcare_centers` | Find licensed Texas child care providers by area, city, provider type, name, age group, schedule, or subsidy acceptance |
+| `get_center_openings` | Check one provider's confirmed openings by age group; an unconfirmed provider answers `not_yet_confirmed` — an opening count is never invented |
+| `get_area_overview` | Count licensed child care operations in a Texas city, or across the listed cities and live areas |
+
+All three tools are read-only. Licensed capacity is never reported as a
+confirmed opening.
+
+## Public data
 
 Public data behind [OpenSlotKids](https://openslotkids.com), a directory of
 Texas child care providers (Licensed, Registered and Listed on the state
@@ -32,17 +89,6 @@ code, no credentials, no email addresses, and no director names.
 Live directory data (four areas, 8,525 providers) is served at
 `https://openslotkids.com/api/v1/meta.json`; the files in this mirror are
 the dated statewide snapshot described above and can differ from live.
-
-## Machine access (MCP)
-
-The same data is queryable through our public, read-only MCP server —
-no login, no key:
-
-- Endpoint: `https://openslotkids-mcp.pages.dev/mcp`
-- Tools: `search_childcare_centers`, `get_center_openings`,
-  `get_about_overview`
-- An unconfirmed provider always answers `not_yet_confirmed` — an opening
-  count is never invented.
 
 ## License
 
