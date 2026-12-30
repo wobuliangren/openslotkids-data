@@ -69,8 +69,8 @@ child care license dataset (data.texas.gov, CC0 1.0). This repository only
 mirrors data that is already public on openslotkids.com. It contains no
 code, no credentials, no email addresses, and no director names.
 
-- **14,253** Texas providers on the state record, all credential types
-  (Licensed, Registered and Listed; snapshot 2026-12-26)
+- **14,252** Texas providers on the state record, all credential types
+  (Licensed, Registered and Listed; snapshot 2026-12-29)
 - Pilot area Tyler–Longview: **142** licensed centers
 - Capacity on the state record in the pilot area: 15,977 places
 - The live site covers 8,525 providers in Tyler–Longview, San Antonio,
