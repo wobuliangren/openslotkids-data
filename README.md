@@ -70,7 +70,7 @@ mirrors data that is already public on openslotkids.com. It contains no
 code, no credentials, no email addresses, and no director names.
 
 - **14,252** Texas providers on the state record, all credential types
-  (Licensed, Registered and Listed; snapshot 2026-12-29)
+  (Licensed, Registered and Listed; snapshot 2026-12-30)
 - Pilot area Tyler–Longview: **142** licensed centers
 - Capacity on the state record in the pilot area: 15,977 places
 - The live site covers 8,525 providers in Tyler–Longview, San Antonio,
@@ -83,7 +83,7 @@ code, no credentials, no email addresses, and no director names.
 | --- | --- |
 | `meta.json` | API index: endpoints, counts, license, updated date |
 | `pilot-centers.json` | The 142 Tyler–Longview Licensed Centers in this snapshot (name, city, county, ZIP, capacity, ages served, credential issuance date, operation ID) |
-| `tx-cities.json` | 820 Texas cities with providers on the state record |
+| `tx-cities.json` | 821 Texas cities with providers on the state record |
 | `manifest.json` | Snapshot date and SHA-256 of every file in this set |
 
 Live directory data (four areas, 8,525 providers) is served at
