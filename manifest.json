@@ -1,25 +1,25 @@
 {
   "files": {
     "README.md": {
-      "sha256": "1fc16a63e38d249a2c32965f9186eba8b0bca75c2523eb9fc4726d495b1ccd4c",
+      "sha256": "27691b0023c062fc1946ee4d3a060b2704c27f7d11ed05ba29f74879f54280c0",
       "size": 3849
     },
     "meta.json": {
-      "sha256": "b6daa5870ecde81c9660a2859a678d311110bc814e2d4873b4a480cac960b4d2",
+      "sha256": "de2cc0ef3684abb7a417d043b972867d2e41343441fdeb89ac44c820425627ff",
       "size": 2264
     },
     "pilot-centers.json": {
-      "sha256": "d451fc96169e4cf4e2dd19e0b313710c009cc046d3f4645b3a743481902a2217",
+      "sha256": "54d3dc96efbc7d3871163bbb733b0143f7d6d590aa8d55123d52aa1545e82604",
       "size": 63584
     },
     "tx-cities.json": {
-      "sha256": "f3203fbedecf7734eab2824f7b5abf81809c6d39adfcb27bac26ebe40a3faea5",
-      "size": 67548
+      "sha256": "ec9f3d799e8bced101f16e9b9b8f18f9c3378d43d03ca81a63ce453821b6e558",
+      "size": 67628
     },
     "tyler-longview-licensed-child-care-centers.pdf": {
-      "sha256": "1ac4cab6d6f9276a231d98c6149a71bdb7a2cdbe5d9a56721eeaf3f0c65c3614",
-      "size": 30174
+      "sha256": "917243d7f78af2e5acf16868d6ce89fdaababddfaf91e4d90a29c873d0a988e5",
+      "size": 30187
     }
   },
-  "snapshot_date": "2026-12-29"
+  "snapshot_date": "2026-12-30"
 }
