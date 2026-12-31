@@ -1,10 +1,10 @@
 {
   "dataset": "OpenSlotKids Texas - licensed child care facilities by city",
   "source": "Texas HHSC Child Care Regulation public records (data.texas.gov dataset bc5r-88dy, CC0)",
-  "dataset_date": "2026-12-29",
+  "dataset_date": "2026-12-30",
   "license": "CC0 - public records",
-  "notes": "Counts are licensed operations from the 2026-12-29 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included.",
-  "count": 820,
+  "notes": "Counts are licensed operations from the 2026-12-30 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included.",
+  "count": 821,
   "cities": [
     {
       "name": "Abbott",
@@ -543,7 +543,7 @@
     },
     {
       "name": "Burleson",
-      "facilities": 29,
+      "facilities": 28,
       "centers": 17
     },
     {
@@ -1148,7 +1148,7 @@
     },
     {
       "name": "El Paso",
-      "facilities": 342,
+      "facilities": 343,
       "centers": 245
     },
     {
@@ -1268,7 +1268,7 @@
     },
     {
       "name": "Fate",
-      "facilities": 14,
+      "facilities": 15,
       "centers": 6
     },
     {
@@ -1448,8 +1448,8 @@
     },
     {
       "name": "Garland",
-      "facilities": 103,
-      "centers": 59
+      "facilities": 102,
+      "centers": 58
     },
     {
       "name": "Garrison",
@@ -1473,7 +1473,7 @@
     },
     {
       "name": "Georgetown",
-      "facilities": 81,
+      "facilities": 82,
       "centers": 42
     },
     {
@@ -1663,8 +1663,13 @@
     },
     {
       "name": "Haslet",
-      "facilities": 26,
+      "facilities": 25,
       "centers": 15
+    },
+    {
+      "name": "Haslett",
+      "facilities": 1,
+      "centers": 0
     },
     {
       "name": "Hawkins",
@@ -2783,7 +2788,7 @@
     },
     {
       "name": "Orange Grove",
-      "facilities": 3,
+      "facilities": 2,
       "centers": 2
     },
     {
@@ -3123,7 +3128,7 @@
     },
     {
       "name": "Richmond",
-      "facilities": 114,
+      "facilities": 113,
       "centers": 70
     },
     {
@@ -3248,7 +3253,7 @@
     },
     {
       "name": "Rusk",
-      "facilities": 4,
+      "facilities": 3,
       "centers": 2
     },
     {
@@ -3288,7 +3293,7 @@
     },
     {
       "name": "San Antonio",
-      "facilities": 741,
+      "facilities": 742,
       "centers": 491
     },
     {
@@ -3898,8 +3903,8 @@
     },
     {
       "name": "Waxahachie",
-      "facilities": 42,
-      "centers": 29
+      "facilities": 43,
+      "centers": 30
     },
     {
       "name": "Weatherford",
