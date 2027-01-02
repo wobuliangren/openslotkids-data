@@ -1,10 +1,10 @@
 {
   "dataset": "OpenSlotKids Texas - licensed child care facilities by city",
   "source": "Texas HHSC Child Care Regulation public records (data.texas.gov dataset bc5r-88dy, CC0)",
-  "dataset_date": "2026-12-31",
+  "dataset_date": "2027-01-01",
   "license": "CC0 - public records",
-  "notes": "Counts are licensed operations from the 2026-12-31 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included.",
-  "count": 820,
+  "notes": "Counts are licensed operations from the 2027-01-01 snapshot: 'facilities' is every licensed operation in the city (centers plus licensed, registered and listed family homes); 'centers' is licensed child care centers only. 5 operations in the records have no city listed and are not in this file. Opening/vacancy status is not included.",
+  "count": 819,
   "cities": [
     {
       "name": "Abbott",
@@ -228,7 +228,7 @@
     },
     {
       "name": "Balch Springs",
-      "facilities": 7,
+      "facilities": 6,
       "centers": 3
     },
     {
@@ -378,7 +378,7 @@
     },
     {
       "name": "Blanco",
-      "facilities": 2,
+      "facilities": 3,
       "centers": 2
     },
     {
@@ -670,11 +670,6 @@
       "name": "Channelview",
       "facilities": 6,
       "centers": 3
-    },
-    {
-      "name": "Charlotte",
-      "facilities": 1,
-      "centers": 1
     },
     {
       "name": "Childress",
@@ -983,7 +978,7 @@
     },
     {
       "name": "DeSoto",
-      "facilities": 43,
+      "facilities": 44,
       "centers": 26
     },
     {
@@ -1333,8 +1328,8 @@
     },
     {
       "name": "Fort Worth",
-      "facilities": 411,
-      "centers": 250
+      "facilities": 412,
+      "centers": 251
     },
     {
       "name": "Franklin",
@@ -1468,7 +1463,7 @@
     },
     {
       "name": "Georgetown",
-      "facilities": 82,
+      "facilities": 83,
       "centers": 42
     },
     {
@@ -1628,8 +1623,8 @@
     },
     {
       "name": "Harker Heights",
-      "facilities": 25,
-      "centers": 15
+      "facilities": 24,
+      "centers": 14
     },
     {
       "name": "Harleton",
@@ -1968,8 +1963,8 @@
     },
     {
       "name": "Katy",
-      "facilities": 302,
-      "centers": 168
+      "facilities": 303,
+      "centers": 169
     },
     {
       "name": "Kaufman",
@@ -2028,8 +2023,8 @@
     },
     {
       "name": "Killeen",
-      "facilities": 156,
-      "centers": 86
+      "facilities": 157,
+      "centers": 87
     },
     {
       "name": "Kingsland",
@@ -2193,8 +2188,8 @@
     },
     {
       "name": "Lavon",
-      "facilities": 4,
-      "centers": 3
+      "facilities": 3,
+      "centers": 2
     },
     {
       "name": "Lawn",
@@ -2403,8 +2398,8 @@
     },
     {
       "name": "Mansfield",
-      "facilities": 41,
-      "centers": 24
+      "facilities": 42,
+      "centers": 25
     },
     {
       "name": "Manvel",
@@ -3288,7 +3283,7 @@
     },
     {
       "name": "San Antonio",
-      "facilities": 742,
+      "facilities": 743,
       "centers": 491
     },
     {
