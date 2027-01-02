@@ -51,8 +51,9 @@ openings for toddlers?”
 | `search_childcare_centers` | Find licensed Texas child care providers by area, city, provider type, name, age group, schedule, or subsidy acceptance |
 | `get_center_openings` | Check one provider's confirmed openings by age group; an unconfirmed provider answers `not_yet_confirmed` — an opening count is never invented |
 | `get_area_overview` | Count licensed child care operations in a Texas city, or across the listed cities and live areas |
+| `estimate_child_care_cost` | Convert a weekly rate a provider quoted you into monthly-average and yearly totals, or range the starting monthly tuition providers themselves listed for a city and age group — an estimate, never a quote, and no made-up averages |
 
-All three tools are read-only. Licensed capacity is never reported as a
+All four tools are read-only. Licensed capacity is never reported as a
 confirmed opening.
 
 ## Public data
@@ -69,12 +70,12 @@ child care license dataset (data.texas.gov, CC0 1.0). This repository only
 mirrors data that is already public on openslotkids.com. It contains no
 code, no credentials, no email addresses, and no director names.
 
-- **14,245** Texas providers on the state record, all credential types
-  (Licensed, Registered and Listed; snapshot 2026-12-31)
+- **14,249** Texas providers on the state record, all credential types
+  (Licensed, Registered and Listed; snapshot 2027-01-01)
 - Pilot area Tyler–Longview: **142** licensed centers
 - Capacity on the state record in the pilot area: 15,977 places
-- The live site covers 8,525 providers in Tyler–Longview, San Antonio,
-  Houston and Dallas–Fort Worth (directory snapshot 2026-12-18); this
+- The live site covers 8,522 providers in Tyler–Longview, San Antonio,
+  Houston and Dallas–Fort Worth (directory snapshot 2026-12-31); this
   mirror is the statewide HHSC snapshot below, not the live directory
 
 ## Files
@@ -83,10 +84,10 @@ code, no credentials, no email addresses, and no director names.
 | --- | --- |
 | `meta.json` | API index: endpoints, counts, license, updated date |
 | `pilot-centers.json` | The 142 Tyler–Longview Licensed Centers in this snapshot (name, city, county, ZIP, capacity, ages served, credential issuance date, operation ID) |
-| `tx-cities.json` | 820 Texas cities with providers on the state record |
+| `tx-cities.json` | 819 Texas cities with providers on the state record |
 | `manifest.json` | Snapshot date and SHA-256 of every file in this set |
 
-Live directory data (four areas, 8,525 providers) is served at
+Live directory data (four areas, 8,522 providers) is served at
 `https://openslotkids.com/api/v1/meta.json`; the files in this mirror are
 the dated statewide snapshot described above and can differ from live.
 
